@@ -1,0 +1,1082 @@
+[
+  {
+    "week": 1,
+    "theme": "健康饮食与轻断食习惯",
+    "summary": "本周新增 5 条饮食健康地道搭配、8 组剑雅高频饮食/健康同替词群、2 句大白话改写与 1 道 Part 1 开口新题。",
+    "collocations": [
+      {
+        "id": "w01_col_1",
+        "phrase": "eat a balanced diet",
+        "blankSentence": "It's tough to eat a ____ diet when you're living on campus.",
+        "answer": "balanced",
+        "meaning": "饮食均衡、荤素搭配",
+        "category": "study",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "别说 eat balance food，固定用形容词 balanced + diet。",
+        "examples": [
+          { "en": "Eating a balanced diet keeps my energy steady all afternoon.", "zh": "饮食均衡让我整个下午精力都很稳。" },
+          { "en": "I'm trying to eat a more balanced diet with extra veggies.", "zh": "我最近在尽量多吃蔬菜让饮食更均衡。" }
+        ]
+      },
+      {
+        "id": "w01_col_2",
+        "phrase": "skip breakfast / meals",
+        "blankSentence": "I used to ____ breakfast just to sleep ten minutes longer.",
+        "answer": "skip",
+        "meaning": "不吃早饭/漏掉一顿饭",
+        "category": "tech",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "别说 don't eat breakfast，用 skip breakfast 瞬间地道。",
+        "examples": [
+          { "en": "Skipping breakfast always leaves me starving by eleven.", "zh": "不吃早饭每次到十一点就饿扁了。" },
+          { "en": "Busy office workers often skip lunch during crunch weeks.", "zh": "忙炸的时候上班族经常连午饭都顾不上吃。" }
+        ]
+      },
+      {
+        "id": "w01_col_3",
+        "phrase": "satisfy my cravings",
+        "blankSentence": "A small square of dark chocolate is enough to ____ my late-night cravings.",
+        "answer": "satisfy",
+        "meaning": "解馋、满足嘴馋的念头",
+        "category": "likes",
+        "intent": "like",
+        "level": "冲刺 7.0",
+        "trap": "craving = 强烈想吃某物的馋意，常作复数 cravings。",
+        "examples": [
+          { "en": "Nothing satisfies a winter craving like a steaming bowl of hotpot.", "zh": "冬天解馋没啥比得上一锅热腾腾的火锅。" },
+          { "en": "Fruit yogurt satisfies my sweet cravings without feeling too heavy.", "zh": "水果酸奶既解甜馋又不觉得负担重。" }
+        ]
+      },
+      {
+        "id": "w01_col_4",
+        "phrase": "be packed with nutrients",
+        "blankSentence": "Homemade soup is warm, cheap, and ____ with nutrients.",
+        "answer": "packed",
+        "meaning": "营养超丰富、满满都是营养",
+        "category": "money",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "告别干巴巴的 full of nutrition，用 packed with nutrients 更鲜活。",
+        "examples": [
+          { "en": "Blueberries and oats make a quick breakfast packed with nutrients.", "zh": "蓝莓配燕麦快手又营养满满。" },
+          { "en": "Fresh seasonal veggies are packed with flavor and nutrients.", "zh": "应季新鲜蔬菜又鲜又有营养。" }
+        ]
+      },
+      {
+        "id": "w01_col_5",
+        "phrase": "watch what I eat",
+        "blankSentence": "Ever since I started running, I've been trying to ____ what I eat.",
+        "answer": "watch",
+        "meaning": "管住嘴、注意饮食控制",
+        "category": "stress",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "大白话神句！比 control my food intake 自然一百倍。",
+        "examples": [
+          { "en": "I try to watch what I eat on weekdays so I can enjoy treats on Sunday.", "zh": "我工作日尽量管住嘴，好留着周日放开吃顿好的。" },
+          { "en": "Watching what you eat matters just as much as hitting the gym.", "zh": "管住嘴跟去健身房动一动一样重要。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["mind", "nutritious", ["wholesome", "nourishing", "nutrient-rich", "healthy"], "有营养的", "阅读/口语", "Wholesome home-cooked meals beat greasy fast food.", "wholesome 既指健康营养也指积极健康"],
+      ["mind", "delicious", ["mouth-watering", "appetizing", "savory", "tasty"], "美味的、诱人的", "口语/阅读", "The bakery fills the street with mouth-watering aromas.", "savory 专指咸香可口（相对 sweet）"],
+      ["mind", "hungry", ["starving", "famished", "ravenous", "peckish"], "饥饿的", "口语/阅读", "I get a bit peckish around four in the afternoon.", "peckish 英式口语「有点嘴馋微饿」"],
+      ["mind", "fresh", ["crisp", "seasonal", "unprocessed", "farm-to-table"], "新鲜的、当季的", "阅读/口语", "Farmers' markets sell crisp seasonal produce every morning.", "produce 作名词指新鲜农产品（不可数）"],
+      ["mind", "fat / overweight", ["obese", "sedentary", "unfit", "out of shape"], "肥胖的、缺乏锻炼的", "阅读/写作", "A sedentary lifestyle increases long-term health risks.", "sedentary 久坐不动的（剑雅健康类必背！）"],
+      ["mind", "digest", ["absorb", "process", "metabolize", "break down"], "消化、吸收", "阅读", "Fiber slows down how quickly the body absorbs sugar.", "break down 分解食物或复杂概念"],
+      ["mind", "portion", ["serving", "helping", "ration", "amount"], "一份饭量", "听力/阅读", "Restaurant servings have grown noticeably larger over time.", "serving 食品包装常见「一份」"],
+      ["mind", "ingredient", ["component", "spice", "seasoning", "produce"], "食材、原料", "听力/口语", "Simple dishes shine when you start with fresh ingredients.", "seasoning 调味料"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w01_plain_1",
+        "category": "study",
+        "intent": "habit",
+        "stiffChinese": "我以前为了多睡十分钟经常不吃早饭，但现在我开始注意管住嘴、尽量吃得营养均衡。",
+        "traps": ["别说 don't eat breakfast", "用 used to 稳锁过去习惯"],
+        "plainChinese": "我以前常为了多睡会儿跳过早饭，现在开始注意饮食均衡了。",
+        "skeletonNote": "I used to skip breakfast 顶前面，转折 but now I watch what I eat。",
+        "blocks": ["I used to skip breakfast", "just to sleep longer,", "but now I try to", "watch what I eat", "and keep a balanced diet."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I used to skip breakfast to get extra sleep, but now I try to eat healthier every morning.", "zh": "我以前常不吃早饭多睡会儿，现在每天早上尽量吃健康点。" },
+          { "level": "地道流畅版 (7.0)", "en": "I used to skip breakfast just to sleep longer, but now I try to watch what I eat and keep a balanced diet.", "zh": "以前我为了多睡十分钟总跳过早饭，现在努力管住嘴保持均衡饮食。" }
+        ],
+        "relatedCollocations": ["w01_col_2", "w01_col_5", "w01_col_1"]
+      },
+      {
+        "id": "w01_plain_2",
+        "category": "likes",
+        "intent": "like",
+        "stiffChinese": "晚上下自习嘴馋的时候，喝一碗自己熬的营养蔬菜汤既解馋又不会觉得负担太重。",
+        "traps": ["别硬翻「嘴馋」mouth greedy", "用 satisfy my cravings + packed with nutrients"],
+        "plainChinese": "晚上嘴馋时喝碗家常汤既营养满满又很解馋。",
+        "skeletonNote": "Whenever 起手引出场景，主句用 homemade soup 作主语。",
+        "blocks": ["Whenever I get cravings", "late at night,", "a bowl of homemade soup", "is packed with nutrients", "and satisfies me right away."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "When I feel hungry at night, having a warm bowl of soup feels healthy and fills me up.", "zh": "晚上饿的时候喝碗热汤既健康又管饱。" },
+          { "level": "地道流畅版 (7.0)", "en": "Whenever I get cravings late at night, a bowl of homemade soup is packed with nutrients and satisfies me right away.", "zh": "每到深夜嘴馋，一碗营养满满的家常热汤立马就能满足我。" }
+        ],
+        "relatedCollocations": ["w01_col_3", "w01_col_4"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w01_spk_1",
+      "part": "Part 1",
+      "topic": "本周特辑 · 早餐与健康饮食",
+      "question": "Do you think having a healthy breakfast is important?",
+      "questionZh": "你觉得吃一顿健康的早餐重要吗？",
+      "bullets": ["直接肯定（以前总不吃，现在发现差别太大）", "给 1 个切身体会（吃饱上午才专注）", "说自己常吃什么简单健康早餐"],
+      "starters": ["Oh, 100 percent—I learned that the hard way...", "Honestly, I used to skip breakfast all the time, but now..."],
+      "targetChunks": ["skip breakfast", "eat a balanced diet", "watch what I eat", "make a huge difference to"],
+      "modelPlain": "Oh, 100 percent—I learned that the hard way. I used to skip breakfast just to stay in bed ten minutes longer, and I always felt drained by mid-morning. Now I try to watch what I eat and grab something simple that's packed with nutrients, like eggs and oats, and it makes a huge difference to my focus."
+    }
+  },
+  {
+    "week": 2,
+    "theme": "数字极简与专注力管理",
+    "summary": "本周聚焦防手机分心与深度专注，新增 5 条高频习惯语块、8 组科技/注意力剑雅同替词群与全新口语练题。",
+    "collocations": [
+      {
+        "id": "w02_col_1",
+        "phrase": "go on a digital detox",
+        "blankSentence": "Every few months I try to go on a weekend ____ detox.",
+        "answer": "digital",
+        "meaning": "进行数字戒断（暂时远离手机社媒）",
+        "category": "tech",
+        "intent": "relax",
+        "level": "冲刺 7.0",
+        "trap": "聊手机成瘾、解压方式都能甩出的 7.5 潮流高分搭配。",
+        "examples": [
+          { "en": "Going on a short digital detox over the weekend felt super refreshing.", "zh": "周末断网两天远离手机感觉特别清爽。" },
+          { "en": "Even a 24-hour digital detox helps reset my attention span.", "zh": "哪怕断网 24 小时都能帮我找回专注力。" }
+        ]
+      },
+      {
+        "id": "w02_col_2",
+        "phrase": "mute notifications",
+        "blankSentence": "The easiest way to stay focused is to ____ all non-essential notifications.",
+        "answer": "mute",
+        "meaning": "把消息提醒调静音、关掉弹窗",
+        "category": "tech",
+        "intent": "helpful",
+        "level": "保底 6.0",
+        "trap": "别说 close phone message sound，就说 mute notifications！",
+        "examples": [
+          { "en": "I mute group chat notifications whenever I'm preparing for an exam.", "zh": "一备考我就把群消息提醒全关静音。" },
+          { "en": "Muting notifications stopped me from picking up my phone every five minutes.", "zh": "关掉提醒后我终于不再五分钟摸一次手机了。" }
+        ]
+      },
+      {
+        "id": "w02_col_3",
+        "phrase": "get easily sidetracked",
+        "blankSentence": "If I study with ten browser tabs open, I get easily ____.",
+        "answer": "sidetracked",
+        "meaning": "特别容易跑偏分神",
+        "category": "study",
+        "intent": "dislike",
+        "level": "冲刺 7.0",
+        "trap": "比 distracted 更生动口语化，记住被动 get sidetracked。",
+        "examples": [
+          { "en": "I meant to check one vocabulary word and got completely sidetracked by short videos.", "zh": "本来就查一个单词，结果刷短视频彻底跑偏了。" },
+          { "en": "Turning off pop-ups keeps me from getting sidetracked.", "zh": "关掉弹窗能防止我分心跑偏。" }
+        ]
+      },
+      {
+        "id": "w02_col_4",
+        "phrase": "get into the zone",
+        "blankSentence": "Once I put on rain sounds and start writing, it takes ten minutes to get into the ____.",
+        "answer": "zone",
+        "meaning": "进入心流状态、完全进入专注节奏",
+        "category": "study",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "in the zone = 沉浸高效状态，聊学习、运动、画画都绝配！",
+        "examples": [
+          { "en": "When I'm in the zone, I can finish an entire essay draft without checking my phone.", "zh": "一旦进入状态，我能一口气写完作文初稿连手机都不看。" },
+          { "en": "Quiet mornings make it so much easier to get into the zone.", "zh": "安静的清晨特别容易让人进入心流状态。" }
+        ]
+      },
+      {
+        "id": "w02_col_5",
+        "phrase": "doomscroll late at night",
+        "blankSentence": "Lying in bed and ____ late at night completely wrecks my sleep.",
+        "answer": "doomscrolling",
+        "meaning": "深夜停不下来地刷手机焦虑信息",
+        "category": "tech",
+        "intent": "habit",
+        "level": "冲刺 7.0",
+        "trap": "也可以直接说 mindlessly scroll（无脑刷手机）。",
+        "examples": [
+          { "en": "Charging my phone across the room broke my habit of doomscrolling.", "zh": "把手机放房间另一头充电治好了我深夜乱刷手机的毛病。" },
+          { "en": "I caught myself mindlessly scrolling for an hour after midnight.", "zh": "半夜我不知不觉又无脑刷了一小时手机。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["mind", "attention span", ["concentration", "focus", "mental stamina", "mindfulness"], "注意力时长", "阅读/写作", "Short clips may gradually shorten our attention span.", "attention span 科技类阅读超级常客"],
+      ["tech", "addicted", ["hooked", "dependent", "obsessed", "compulsive"], "上瘾的、沉迷的", "阅读/口语", "Compulsive phone checking interrupts deep thinking.", "compulsive 强迫性的/管不住手的"],
+      ["method", "simplify", ["streamline", "declutter", "trim down", "strip back"], "简化、断舍离", "阅读/口语", "Decluttering my desk instantly made studying feel calmer.", "declutter 清理杂物/精简界面"],
+      ["problem", "overwhelm", ["flood", "inundate", "bombard", "swamp"], "淹没、信息轰炸", "阅读", "Users are bombarded with thousands of ads each week.", "be bombarded with 遭到……轰炸"],
+      ["method", "disconnect", ["unplug", "log off", "step away", "switch off"], "断开连接、彻底放松", "口语/阅读", "It's healthy to unplug from work emails on Sunday.", "unplug 拔掉插头/脱离网络"],
+      ["degree", "constant", ["nonstop", "incessant", "relentless", "perpetual"], "没完没了的", "阅读", "Incessant pings from chat apps ruin concentration.", "incessant 连绵不断让人烦的"],
+      ["mind", "calm", ["serene", "tranquil", "composed", "at ease"], "平静的、安宁的", "阅读/口语", "Early mornings in the library feel remarkably tranquil.", "tranquil 宁静清幽"],
+      ["tech", "algorithm", ["feed", "recommendation system", "curation", "automation"], "算法、推荐流", "阅读/写作", "Social feeds are engineered to hold user attention.", "feed 信息流"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w02_plain_1",
+        "category": "tech",
+        "intent": "helpful",
+        "stiffChinese": "学习的时候把无关的群消息调成静音，可以防止我跑偏分神，更快进入专注状态。",
+        "traps": ["别说 close message sound", "用 mute notifications + get sidetracked + get into the zone"],
+        "plainChinese": "把提醒调静音就不容易分心，很快就能进入学习状态。",
+        "skeletonNote": "Muting notifications 作主语，keeps me from getting sidetracked + helps me get into the zone。",
+        "blocks": ["Muting non-essential notifications", "keeps me from", "getting sidetracked,", "so I can get into the zone", "much faster."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Turning off phone notifications stops me from getting distracted and helps me focus faster.", "zh": "关掉手机提醒能防止我分心，帮我更快专心下来。" },
+          { "level": "地道流畅版 (7.0)", "en": "Muting non-essential notifications keeps me from getting sidetracked, so I can get into the zone much faster.", "zh": "把无关提醒静音能防跑偏，让我更快进入心流状态。" }
+        ],
+        "relatedCollocations": ["w02_col_2", "w02_col_3", "w02_col_4"]
+      },
+      {
+        "id": "w02_plain_2",
+        "category": "tech",
+        "intent": "relax",
+        "stiffChinese": "每隔一段时间周末远离手机做个数字戒断，对我恢复精力和专注力有特别大的帮助。",
+        "traps": ["别说 away from phone make me energy", "用 go on a digital detox + recharge my batteries"],
+        "plainChinese": "周末偶尔远离手机断网两天，真的特别帮我回血找回专注力。",
+        "skeletonNote": "Going on a short digital detox 作主语，谓语三单 helps。",
+        "blocks": ["Going on a short", "digital detox", "every once in a while", "really helps me", "recharge my batteries."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Staying off my phone for a whole weekend sometimes really helps me rest my mind.", "zh": "有时候整个周末不碰手机真能让大脑好好歇歇。" },
+          { "level": "地道流畅版 (7.0)", "en": "Going on a short digital detox every once in a while really helps me recharge my batteries.", "zh": "每隔一阵来次短暂数字戒断，特别帮我充电回血。" }
+        ],
+        "relatedCollocations": ["w02_col_1"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w02_spk_1",
+      "part": "Part 1",
+      "topic": "本周特辑 · 专注力与关掉干扰",
+      "question": "What helps you stay focused when you need to study or work?",
+      "questionZh": "你需要学习或工作时，什么办法最能帮你保持专注？",
+      "bullets": ["分享 1 个简单物理动作（把提醒静音/放隔壁）", "说说防跑偏的效果（更快进状态）", "补充一个小习惯（听白噪音/去安静角落）"],
+      "starters": ["For me, the biggest trick is muting all my notifications...", "Honestly, I get easily sidetracked unless I..."],
+      "targetChunks": ["mute notifications", "get easily sidetracked", "get into the zone", "get a lot done"],
+      "modelPlain": "Honestly, I get easily sidetracked if my phone keeps lighting up on the desk. So the biggest trick for me is muting all notifications and putting my phone in another room. Once the room is quiet and I put on soft rain sounds, it only takes ten minutes to get into the zone and get a lot done."
+    }
+  },
+  {
+    "week": 3,
+    "theme": "城市微度假与 Citywalk",
+    "summary": "本周带来 Citywalk 与城市探索地道语块，补充 8 组城市/建筑/漫步剑雅同替词与实战改写。",
+    "collocations": [
+      {
+        "id": "w03_col_1",
+        "phrase": "wander aimlessly around",
+        "blankSentence": "On cool afternoons I love ____ aimlessly around old historic alleys.",
+        "answer": "wandering",
+        "meaning": "漫无目的地闲逛（Citywalk 最地道英文表达！）",
+        "category": "places",
+        "intent": "relax",
+        "level": "冲刺 7.0",
+        "trap": "别把 Citywalk 硬直译成 city walking，老外说 wander around / explore on foot！",
+        "examples": [
+          { "en": "Wandering aimlessly around a new neighborhood is how I find the best cafés.", "zh": "在新街区漫无目的地闲逛总能让我发现最棒的咖啡馆。" },
+          { "en": "We wandered around the riverside market until sunset.", "zh": "我们在江边集市一直晃悠到日落。" }
+        ]
+      },
+      {
+        "id": "w03_col_2",
+        "phrase": "stumble upon + a spot",
+        "blankSentence": "We took a wrong turn and ____ upon the coolest indie bookstore.",
+        "answer": "stumbled",
+        "meaning": "无意中偶遇、歪打正着撞见（宝藏小店）",
+        "category": "places",
+        "intent": "past",
+        "level": "冲刺 7.0",
+        "trap": "讲旅游/散步惊喜发现时超自然，比 accidentally find 高级太多。",
+        "examples": [
+          { "en": "I stumbled upon a tiny jazz bar tucked behind the train station.", "zh": "我在火车站后面拐角偶遇了一家超小众的爵士酒吧。" },
+          { "en": "The best travel memories often happen when you stumble upon something unplanned.", "zh": "最棒的旅行记忆往往来自计划之外的偶遇。" }
+        ]
+      },
+      {
+        "id": "w03_col_3",
+        "phrase": "explore on foot",
+        "blankSentence": "The old town is compact, so the best way to see it is to ____ on foot.",
+        "answer": "explore",
+        "meaning": "徒步探索、靠双脚丈量",
+        "category": "places",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "固定用 on foot（单数 foot，不加 s！）。",
+        "examples": [
+          { "en": "Exploring a city on foot lets you notice tiny details you'd miss by taxi.", "zh": "徒步逛城市能注意到打车时会错过的小细节。" },
+          { "en": "We spent the whole Saturday exploring the harbor district on foot.", "zh": "我们周六一整天都在步行探索海港老区。" }
+        ]
+      },
+      {
+        "id": "w03_col_4",
+        "phrase": "be steeped in history",
+        "blankSentence": "Those narrow brick lanes are ____ in hundreds of years of local history.",
+        "answer": "steeped",
+        "meaning": "浸润着浓厚历史底蕴（夸老城/古迹 7.5 亮点）",
+        "category": "places",
+        "intent": "crowd",
+        "level": "冲刺 7.0",
+        "trap": "记住 be steeped in history / tradition，比 have a long history 惊艳十倍！",
+        "examples": [
+          { "en": "Xi'an is a city steeped in history, with ancient walls right next to modern cafés.", "zh": "西安是一座浸润着深厚历史的城市，古城墙旁就是现代咖啡馆。" },
+          { "en": "The old teahouse feels steeped in tradition.", "zh": "那家老茶馆处处透着传统韵味。" }
+        ]
+      },
+      {
+        "id": "w03_col_5",
+        "phrase": "take a quick weekend getaway",
+        "blankSentence": "Whenever work gets hectic, I crave a quick weekend ____ to the mountains.",
+        "answer": "getaway",
+        "meaning": "来一场短途周末微度假",
+        "category": "stress",
+        "intent": "relax",
+        "level": "冲刺 7.0",
+        "trap": "getaway 作名词连写，指短暂逃离日常的微度假。",
+        "examples": [
+          { "en": "A two-day getaway to a nearby coastal town doesn't break the bank.", "zh": "去附近海边小镇微度假两天压根花不了多少钱。" },
+          { "en": "High-speed rail makes weekend getaways super easy.", "zh": "高铁让周末短途微度假变得太轻松了。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["places", "walk / stroll", ["wander", "stroll", "ramble", "roam"], "漫步、闲逛", "口语/阅读", "Couples strolled along the tree-lined boulevard at dusk.", "stroll 悠闲散步；ramble 乡间长途漫步"],
+      ["places", "pedestrian", ["walker", "foot traffic", "walkable", "car-free"], "行人的、步行的", "听力/阅读", "Turning the center into a car-free zone boosted small shops.", "pedestrian zone 步行街（听力地图题高频！）"],
+      ["places", "alley / street", ["lane", "boulevard", "avenue", "backstreet"], "小巷、大道", "听力/阅读", "Quiet backstreets often hide the tastiest family diners.", "boulevard 林荫大道；lane 窄巷"],
+      ["places", "picturesque", ["scenic", "charming", "photogenic", "idyllic"], "风景如画的", "口语/阅读", "The hillside village looks wonderfully picturesque in spring.", "idyllic 田园诗般宁静美丽的"],
+      ["places", "vibrant", ["lively", "bustling", "dynamic", "energetic"], "充满活力的", "口语/写作", "Night markets give the district a vibrant evening culture.", "bustling 熙熙攘攘热闹的"],
+      ["places", "landmark", ["monument", "attraction", "heritage site", "icon"], "地标、名胜", "阅读/听力", "The stone bridge has stood as a local landmark for centuries.", "monument 纪念碑/历史古迹"],
+      ["places", "architecture", ["facade", "structure", "skyline", "craftsmanship"], "建筑、外观", "阅读/听力", "Restorers carefully preserved the theater's original brick facade.", "facade 建筑正面外立面"],
+      ["places", "renovate", ["refurbish", "restore", "revamp", "modernize"], "翻新、修缮", "听力/阅读", "The town refurbished an abandoned mill into an art space.", "refurbish 听力旧屋改造场景必考词！"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w03_plain_1",
+        "category": "places",
+        "intent": "relax",
+        "stiffChinese": "我很喜欢周末步行探索历史悠久的老城区，经常能歪打正着偶遇特别棒的小众咖啡馆。",
+        "traps": ["别说 city walking", "用 explore on foot + steeped in history + stumble upon"],
+        "plainChinese": "我爱周末走路瞎逛老街，总能碰巧撞见宝藏小咖啡店。",
+        "skeletonNote": "I love exploring old neighborhoods on foot 顶前面，because 接 stumble upon。",
+        "blocks": ["I love exploring", "historic neighborhoods on foot", "on weekends,", "because I always stumble upon", "hidden gems of cafés."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I love walking around old streets on weekends because I often find cute little coffee shops by surprise.", "zh": "我爱周末在老街随便逛，经常能惊喜发现可爱的小咖啡馆。" },
+          { "level": "地道流畅版 (7.0)", "en": "I love exploring historic neighborhoods on foot on weekends, because I always stumble upon hidden gems of cafés.", "zh": "我超爱周末徒步逛历史老街区，总能偶遇宝藏小咖啡馆。" }
+        ],
+        "relatedCollocations": ["w03_col_3", "w03_col_2"]
+      },
+      {
+        "id": "w03_plain_2",
+        "category": "stress",
+        "intent": "relax",
+        "stiffChinese": "高铁的发展让周末去周边小镇短途微度假变得特别省事，而且也不会花太多钱。",
+        "traps": ["别说 high-speed train is very convenient for short travel", "用 weekend getaway + without breaking the bank"],
+        "plainChinese": "有了高铁，周末去附近小镇玩两天超省事还不肉疼。",
+        "skeletonNote": "High-speed trains make weekend getaways super easy 顶主干，without breaking the bank 放屁股后面。",
+        "blocks": ["High-speed trains make", "taking a quick weekend getaway", "super easy,", "and you can unwind", "without breaking the bank."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Fast trains make it super easy and affordable to visit a nearby town for the weekend.", "zh": "高铁让周末去周边小镇玩变得又方便又实惠。" },
+          { "level": "地道流畅版 (7.0)", "en": "High-speed trains make taking a quick weekend getaway super easy, and you can unwind without breaking the bank.", "zh": "高铁让周末短途微度假超轻松，解压还完全不破费。" }
+        ],
+        "relatedCollocations": ["w03_col_5"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w03_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 一次悠闲的城市漫步",
+      "question": "Describe an enjoyable walk you took in a city or town.",
+      "questionZh": "描述一次你在城市或小镇里很愉快的散步经历",
+      "bullets": ["在哪儿走、啥季节（过去时起手！）", "沿途看到啥（老街、建筑、偶遇小店）", "为什么让你印象深刻（放松、有烟火气）"],
+      "starters": ["Last autumn, I took an unforgettable walk through the old quarter of...", "Instead of taking a cab, I decided to explore the area on foot..."],
+      "targetChunks": ["explore on foot", "wander aimlessly around", "stumble upon", "be steeped in history"],
+      "modelPlain": "Last autumn, I spent a sunny afternoon exploring an old canal town on foot. Instead of following a strict tourist checklist, I just wandered aimlessly around narrow brick lanes steeped in history. Halfway through, I stumbled upon a quiet teahouse overlooking the water. Sitting there soaking up the sun felt like the best weekend getaway I'd had all year."
+    }
+  },
+  {
+    "week": 4,
+    "theme": "人工智能与未来职场技能",
+    "summary": "本周直击 Part 3 高频 AI 与职业发展话题，新增 5 条职场语块、8 组科技就业同替与实战改写。",
+    "collocations": [
+      {
+        "id": "w04_col_1",
+        "phrase": "handle repetitive grunt work",
+        "blankSentence": "AI is fantastic at handling ____ tasks so humans can focus on creativity.",
+        "answer": "repetitive",
+        "meaning": "包揽枯燥重复的杂活",
+        "category": "tech",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "grunt work = 繁琐无趣的基础杂活，口语极接地气。",
+        "examples": [
+          { "en": "Letting software handle repetitive formatting frees up hours every week.", "zh": "让软件干那些重复排版的杂活每周能省出好几个小时。" },
+          { "en": "Automation takes over repetitive tasks faster than humans ever could.", "zh": "自动化处理重复性任务比人快多了。" }
+        ]
+      },
+      {
+        "id": "w04_col_2",
+        "phrase": "future-proof my career",
+        "blankSentence": "Learning soft skills like storytelling helps ____-proof your career.",
+        "answer": "future",
+        "meaning": "让职业具备抗淘汰能力、面向未来不落伍",
+        "category": "study",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "future-proof 作动词超酷：future-proof my skills / career。",
+        "examples": [
+          { "en": "Continuous learning is the smartest way to future-proof your career.", "zh": "持续学习是让职场不被淘汰的最聪明办法。" },
+          { "en": "Combining tech fluency with empathy really future-proofs your resume.", "zh": "把懂技术和懂共情结合起来，简历绝对抗打。" }
+        ]
+      },
+      {
+        "id": "w04_col_3",
+        "phrase": "the human touch",
+        "blankSentence": "No matter how smart chatbots get, teaching still needs the ____ touch.",
+        "answer": "human",
+        "meaning": "人情味、人类独有的温度与共情",
+        "category": "people",
+        "intent": "opinion",
+        "level": "保底 6.0",
+        "trap": "Part 3 谈 AI 会不会取代老师/医生/厨师时的必杀金块！",
+        "examples": [
+          { "en": "Healthcare and counseling will always require the human touch.", "zh": "医疗和心理咨询永远离不开人类的温度。" },
+          { "en": "Small cafés beat vending machines because of the warm human touch.", "zh": "小咖啡馆赢过自动贩卖机靠的就是那份人情味。" }
+        ]
+      },
+      {
+        "id": "w04_col_4",
+        "phrase": "stay ahead of the curve",
+        "blankSentence": "In fast-moving industries, you have to keep learning to stay ____ of the curve.",
+        "answer": "ahead",
+        "meaning": "走在趋势前面、保持领先优势",
+        "category": "study",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "固定搭配 stay ahead of the curve，聊职场与科技发展百搭。",
+        "examples": [
+          { "en": "Reading industry newsletters helps young designers stay ahead of the curve.", "zh": "看行业简报能帮年轻设计师紧跟前沿不掉队。" },
+          { "en": "Companies that embrace new tools early usually stay ahead of the curve.", "zh": "早早拥抱新工具的公司通常能抢占先机。" }
+        ]
+      },
+      {
+        "id": "w04_col_5",
+        "phrase": "work smarter, not harder",
+        "blankSentence": "Good productivity tools help you work ____, not harder.",
+        "answer": "smarter",
+        "meaning": "巧干而不是死干（效率话题金句）",
+        "category": "study",
+        "intent": "helpful",
+        "level": "保底 6.0",
+        "trap": "短小精悍、母语者张口就来的大白话金句。",
+        "examples": [
+          { "en": "Templates and shortcuts are all about working smarter, not harder.", "zh": "用模板和快捷键核心就是巧干省力。" },
+          { "en": "Learning to prioritize helped me work smarter instead of pulling all-nighters.", "zh": "学会分清轻重缓急让我效率更高，不用再硬熬通宵。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["tech", "automate", ["mechanize", "streamline", "digitize", "computerize"], "自动化、数字化", "阅读/写作", "Factories digitized quality checks to reduce defects.", "mechanize 机械化"],
+      ["society", "job loss", ["redundancy", "layoff", "displacement", "unemployment"], "裁员、失业", "阅读/写作", "Automation raises concerns about clerical job displacement.", "redundancy 英式雅思常考「裁员」"],
+      ["mind", "empathy", ["compassion", "emotional intelligence", "understanding", "warmth"], "共情力、同理心", "口语/阅读", "Empathy is one skill machines cannot genuinely replicate.", "compassion 同情关爱"],
+      ["method", "reskill", ["retrain", "upskill", "adapt", "diversify"], "技能再培训、提升技能", "阅读/写作", "Governments should fund programs to help workers reskill.", "upskill 技能升级（职场热点词）"],
+      ["opinion", "ethical", ["moral", "responsible", "fair", "transparent"], "合乎伦理的、透明的", "阅读/写作", "Tech firms must build transparent and ethical AI guidelines.", "transparent 透明公开的"],
+      ["tech", "privacy", ["confidentiality", "data security", "anonymity", "consent"], "隐私、保密性", "阅读/写作", "Apps should ask for clear consent before collecting data.", "consent 知情同意"],
+      ["method", "productivity", ["output", "efficiency", "performance", "effectiveness"], "生产力、产出效率", "阅读/写作", "Shorter meetings immediately boosted team output.", "output 产出"],
+      ["method", "collaborate", ["co-create", "partner with", "pool resources", "synergize"], "协同合作", "阅读/口语", "Humans and AI work best when they complement each other.", "complement 互补（注意别和 compliment 赞美混！）"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w04_plain_1",
+        "category": "tech",
+        "intent": "opinion",
+        "stiffChinese": "人工智能虽然能包揽大量重复繁琐的工作，但在教育和医疗里它永远替代不了人的温度。",
+        "traps": ["别用 Although...but...", "用 handle repetitive tasks + the human touch"],
+        "plainChinese": "AI 很会干重复杂活，但教书看病永远离不开人情味。",
+        "skeletonNote": "While AI is great at..., it can never replace the human touch。",
+        "blocks": ["While AI is great at", "handling repetitive tasks,", "it can never replace", "the human touch", "in teaching and healthcare."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "AI can do boring, repeated work very fast, but teachers and doctors still need real human warmth.", "zh": "AI 干无聊重复活很快，但老师和医生还是需要真实的人情味。" },
+          { "level": "地道流畅版 (7.0)", "en": "While AI is great at handling repetitive tasks, it can never replace the human touch in teaching and healthcare.", "zh": "虽然 AI 擅长包揽重复杂活，但在教育和医疗里它永远取代不了人的温度。" }
+        ],
+        "relatedCollocations": ["w04_col_1", "w04_col_3"]
+      },
+      {
+        "id": "w04_plain_2",
+        "category": "study",
+        "intent": "change",
+        "stiffChinese": "想在快速变化的行业里不被淘汰，就得学会巧干而不是盲目加班，同时持续学新技能。",
+        "traps": ["别直译 not be eliminated", "用 stay ahead of the curve + work smarter, not harder"],
+        "plainChinese": "想走在行业前面不掉队，就得巧干加持续学新本事。",
+        "skeletonNote": "To stay ahead of the curve 开头表目的，主句接 you need to...",
+        "blocks": ["To stay ahead of the curve,", "you need to work smarter,", "not harder,", "and keep picking up skills", "that future-proof your career."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "To keep up in a fast-changing job market, you should work efficiently and keep learning new skills.", "zh": "想跟上快速变化的职场，就得高效干活并持续学新技能。" },
+          { "level": "地道流畅版 (7.0)", "en": "To stay ahead of the curve, you need to work smarter, not harder, and keep picking up skills that future-proof your career.", "zh": "想走在趋势前面，就得学会巧干而不是死磕，并持续打磨抗淘汰的技能。" }
+        ],
+        "relatedCollocations": ["w04_col_4", "w04_col_5", "w04_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w04_spk_1",
+      "part": "Part 3",
+      "topic": "本周特辑 · AI 会取代人类工作吗？",
+      "question": "Do you think artificial intelligence will replace most human jobs in the future?",
+      "questionZh": "你认为人工智能未来会取代大多数人类工作吗？",
+      "bullets": ["先表态（会改写很多岗位，但不会全部取代）", "说明 AI 擅长啥（重复性杂活）", "点出人类不可替代处（人情味/共情/创造力）"],
+      "starters": ["Personally, I think it will reshape jobs rather than wipe them all out...", "While AI is amazing at handling repetitive work, I don't think..."],
+      "targetChunks": ["handle repetitive grunt work", "the human touch", "future-proof my career", "a double-edged sword"],
+      "modelPlain": "Personally, I think AI will reshape jobs rather than wipe them all out. Sure, it's amazing at handling repetitive tasks like sorting data or drafting basic reports, which helps people work smarter. However, fields like teaching, healthcare, and creative design rely heavily on empathy and the human touch—and machines just can't replace that."
+    }
+  },
+  {
+    "week": 5,
+    "theme": "宠物陪伴与情绪价值",
+    "summary": "本周上新宠物与情感陪伴主题：5 条温暖口语语块、8 组动物/情感同替、2 句改写与 1 道口语真题。",
+    "collocations": [
+      {
+        "id": "w05_col_1",
+        "phrase": "be a huge comfort",
+        "blankSentence": "Coming home to a wagging tail is a huge ____ after a rough day.",
+        "answer": "comfort",
+        "meaning": "莫大的慰藉、特别治愈暖心",
+        "category": "stress",
+        "intent": "relax",
+        "level": "保底 6.0",
+        "trap": "a huge / great comfort，聊宠物、家人、老歌都超好用。",
+        "examples": [
+          { "en": "Having a cat curled up beside me while I study is such a comfort.", "zh": "学习时有只猫蜷在旁边真的太治愈了。" },
+          { "en": "Talking to my mom on the phone was a huge comfort during my first semester.", "zh": "大一刚开学那会儿跟妈妈通电话给了我莫大安慰。" }
+        ]
+      },
+      {
+        "id": "w05_col_2",
+        "phrase": "provide unconditional love",
+        "blankSentence": "People adore dogs because they offer ____ love and loyalty.",
+        "answer": "unconditional",
+        "meaning": "给予无条件的爱与陪伴",
+        "category": "people",
+        "intent": "social",
+        "level": "冲刺 7.0",
+        "trap": "形容宠物或家人情感支持时的黄金短语。",
+        "examples": [
+          { "en": "Pets don't judge your grades—they just give you unconditional love.", "zh": "宠物不在乎你考几分，只会无条件爱你。" },
+          { "en": "Growing up with unconditional support gave me tons of confidence.", "zh": "在无条件支持的家里长大让我特别有底气。" }
+        ]
+      },
+      {
+        "id": "w05_col_3",
+        "phrase": "be a big commitment",
+        "blankSentence": "Adopting a puppy sounds cute, yet it's a huge ____ of time and money.",
+        "answer": "commitment",
+        "meaning": "一份沉甸甸的长期责任（劝退冲动养宠/谈婚育/读研高频）",
+        "category": "money",
+        "intent": "opinion",
+        "level": "保底 6.0",
+        "trap": "a big commitment = 需要长期投入时间和精力的责任！",
+        "examples": [
+          { "en": "I'd love a dog, but living alone makes it too big a commitment right now.", "zh": "我超想养狗，但现在独居实在担不起这份长期责任。" },
+          { "en": "Training for a marathon is a serious time commitment.", "zh": "备战马拉松得投入相当多时间精力。" }
+        ]
+      },
+      {
+        "id": "w05_col_4",
+        "phrase": "keep me company",
+        "blankSentence": "When I work late at home, my cat sits on the desk to ____ me company.",
+        "answer": "keep",
+        "meaning": "陪伴我、让我不孤单（告别生硬的 accompany me！）",
+        "category": "people",
+        "intent": "social",
+        "level": "保底 6.0",
+        "trap": "口语里 99% 说 keep me company，不说 accompany me！",
+        "examples": [
+          { "en": "Listening to podcasts keeps me company while I clean the apartment.", "zh": "打扫卫生时听播客陪着我一点不无聊。" },
+          { "en": "My grandpa adopted a rescued dog to keep him company.", "zh": "爷爷领养了只流浪狗作伴。" }
+        ]
+      },
+      {
+        "id": "w05_col_5",
+        "phrase": "brighten up my day",
+        "blankSentence": "Seeing funny golden retriever videos never fails to ____ up my day.",
+        "answer": "brighten",
+        "meaning": "点亮我的一天、瞬间让心情明朗起来",
+        "category": "likes",
+        "intent": "like",
+        "level": "保底 6.0",
+        "trap": "和 lift my mood / cheer me up 换着用，表达超丰富！",
+        "examples": [
+          { "en": "A friendly smile from a barista can genuinely brighten up your morning.", "zh": "咖啡师一个友善的微笑真能点亮一整早的心情。" },
+          { "en": "Playing fetch with my dog always brightens up my day.", "zh": "跟狗狗玩丢球总让我瞬间开心起来。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["people", "companion", ["mate", "buddy", "partner", "loyal friend"], "伴侣、伙伴", "口语/阅读", "Dogs have been loyal human companions for thousands of years.", "companion 既指同伴也指伴侣动物"],
+      ["people", "lonely", ["isolated", "solitary", "alone", "alienated"], "孤独的、孤立的", "阅读/写作", "Urban apartment living can leave elderly residents feeling isolated.", "solitary 偏好独居的（中性，动物阅读高频）"],
+      ["people", "loyal", ["faithful", "devoted", "trustworthy", "steadfast"], "忠诚的、忠实的", "阅读/口语", "Golden retrievers are famous for their gentle, devoted nature.", "devoted 挚爱忠诚的"],
+      ["mind", "responsibility", ["obligation", "duty", "commitment", "accountability"], "责任、义务", "阅读/写作", "Caring for a pet teaches children empathy and accountability.", "accountability 担当负责"],
+      ["nature", "adopt", ["rescue", "take in", "foster", "shelter"], "领养、收容", "听力/口语", "More young families choose to adopt rescued shelter animals.", "foster 临时寄养"],
+      ["nature", "tame / gentle", ["docile", "affectionate", "playful", "mild-mannered"], "温顺的、亲人的", "阅读/口语", "Indoor cats are usually affectionate once they trust you.", "docile 温顺听话的"],
+      ["mind", "emotional support", ["comfort", "reassurance", "solace", "companionship"], "情绪价值、情感慰藉", "阅读/写作", "Pets offer quiet companionship that lowers daily anxiety.", "companionship 陪伴"],
+      ["society", "vet / care", ["grooming", "upkeep", "veterinary care", "welfare"], "养护、动物福利", "听力/阅读", "Pet owners should budget for routine veterinary care and upkeep.", "upkeep 日常养护费（听力高频！）"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w05_plain_1",
+        "category": "people",
+        "intent": "opinion",
+        "stiffChinese": "养一只小狗虽然能天天陪着我、特别治愈，但养宠物其实是一份很沉重的时间和金钱责任。",
+        "traps": ["别说 accompany me", "用 keep me company + be a big commitment"],
+        "plainChinese": "养狗虽说能作伴又治愈，但确实要花大把时间和钱，责任不小。",
+        "skeletonNote": "Even though having a dog..., it's still a huge commitment。",
+        "blocks": ["Even though a puppy", "would keep me company", "and be a huge comfort,", "raising a pet is still", "a really big commitment."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "A dog would keep me company and make me happy, yet taking care of one takes way too much time and money right now.", "zh": "养狗能陪着我让我开心，但现在照顾一只狗太费时间花钱了。" },
+          { "level": "地道流畅版 (7.0)", "en": "Even though a puppy would keep me company and be a huge comfort, raising a pet is still a really big commitment.", "zh": "虽然小狗能陪着我特别暖心，但养宠物终究是一份沉甸甸的长期责任。" }
+        ],
+        "relatedCollocations": ["w05_col_4", "w05_col_1", "w05_col_3"]
+      },
+      {
+        "id": "w05_plain_2",
+        "category": "likes",
+        "intent": "like",
+        "stiffChinese": "每次累了一整天回家看到小猫迎上来，它无条件的陪伴总能瞬间点亮我一整天的心情。",
+        "traps": ["别直译 let my mood become bright", "用 brighten up my day + unconditional love"],
+        "plainChinese": "累一天回家看见小猫蹭过来，立马就能把坏心情一扫而空。",
+        "skeletonNote": "Coming home to my cat 动名词开头，谓语三单 brightens up my day。",
+        "blocks": ["Coming home to my cat", "after a tiring day", "never fails to", "brighten up my day", "with unconditional love."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Seeing my cat wait by the door after a long day always cheers me up right away.", "zh": "累一天回家看到小猫在门边等我，立马就能把我哄开心。" },
+          { "level": "地道流畅版 (7.0)", "en": "Coming home to my cat after a tiring day never fails to brighten up my day with unconditional love.", "zh": "累了一天回家看到小猫，它无条件的陪伴总能瞬间点亮我的心情。" }
+        ],
+        "relatedCollocations": ["w05_col_5", "w05_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w05_spk_1",
+      "part": "Part 1",
+      "topic": "本周特辑 · 养宠物与陪伴",
+      "question": "Why do you think so many people keep pets nowadays?",
+      "questionZh": "你觉得现在为什么这么多人养宠物？",
+      "bullets": ["点出大城市独居节奏快（需要作伴和慰藉）", "说宠物带来的情绪价值（点亮心情、无条件陪伴）", "顺嘴补一句养宠也是份责任"],
+      "starters": ["I think the main reason is that city life can feel pretty lonely...", "Honestly, pets are such a huge comfort after a stressful day..."],
+      "targetChunks": ["keep me company", "be a huge comfort", "brighten up my day", "be a big commitment"],
+      "modelPlain": "I think the main reason is that living in big cities can feel pretty lonely and stressful. Having a cat or dog at home to keep you company is a huge comfort—they offer unconditional love and instantly brighten up your day. Of course, owning a pet is a big commitment, so people still need to think carefully before adopting one."
+    }
+  },
+  {
+    "week": 6,
+    "theme": "可持续消费与二手循环",
+    "summary": "本周围绕环保购物与二手循环经济，新增 5 条省钱环保语块、8 组消费/可持续同替词群与口语练题。",
+    "collocations": [
+      {
+        "id": "w06_col_1",
+        "phrase": "buy secondhand / pre-loved items",
+        "blankSentence": "Buying ____ furniture saved me half my moving budget.",
+        "answer": "secondhand",
+        "meaning": "买二手/闲置好物（pre-loved 听起来更温馨高级！）",
+        "category": "money",
+        "intent": "value",
+        "level": "保底 6.0",
+        "trap": "pre-loved 是欧美年轻人最爱用的「闲置二手好物」高情商说法！",
+        "examples": [
+          { "en": "I love hunting for pre-loved textbooks and vintage jackets online.", "zh": "我特喜欢在网上淘二手教材和复古外套。" },
+          { "en": "Buying secondhand electronics is smart as long as you check the warranty.", "zh": "只要看准保修，买二手电子产品其实很划算。" }
+        ]
+      },
+      {
+        "id": "w06_col_2",
+        "phrase": "give old things a second life",
+        "blankSentence": "Repairing and donating clothes gives old items a ____ life.",
+        "answer": "second",
+        "meaning": "给旧物第二次生命、物尽其用",
+        "category": "places",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "环保/极简/二手话题里的温暖 7 分亮点表达。",
+        "examples": [
+          { "en": "Reselling my old camera gave it a second life with a photography student.", "zh": "把旧相机转卖给学摄影的学生，让它又焕发了新生。" },
+          { "en": "Turning glass jars into flower vases gives packaging a second life.", "zh": "拿旧玻璃罐当花瓶特别物尽其用。" }
+        ]
+      },
+      {
+        "id": "w06_col_3",
+        "phrase": "resist impulse buying",
+        "blankSentence": "Waiting 48 hours before clicking checkout helps me ____ impulse buying.",
+        "answer": "resist",
+        "meaning": "忍住冲动消费、管住剁手",
+        "category": "money",
+        "intent": "habit",
+        "level": "冲刺 7.0",
+        "trap": "impulse buying = 冲动剁手购物，写作口语通杀！",
+        "examples": [
+          { "en": "Flash sales are designed to make it hard to resist impulse buying.", "zh": "限时秒杀就是专门让人管不住手冲动下单的。" },
+          { "en": "Making a shopping list helps me resist impulse buys at the supermarket.", "zh": "列购物清单能帮我在超市忍住不乱买。" }
+        ]
+      },
+      {
+        "id": "w06_col_4",
+        "phrase": "built to last",
+        "blankSentence": "I'd rather spend a little more on a backpack that's ____ to last.",
+        "answer": "built",
+        "meaning": "结实耐造、能用很多年",
+        "category": "money",
+        "intent": "value",
+        "level": "保底 6.0",
+        "trap": "比 very durable and strong 更地道精炼！",
+        "examples": [
+          { "en": "Fast-fashion sweaters look cute, yet they're rarely built to last.", "zh": "快时尚毛衣看着好看，但通常不太耐穿。" },
+          { "en": "My dad still uses a leather bag from 2005—things back then were built to last.", "zh": "我爸现在还背着 05 年的皮包，那会儿东西真结实耐造。" }
+        ]
+      },
+      {
+        "id": "w06_col_5",
+        "phrase": "gather dust",
+        "blankSentence": "I bought an expensive guitar two years ago, and now it's just ____ dust in the corner.",
+        "answer": "gathering",
+        "meaning": "在角落吃灰、买回来完全闲置",
+        "category": "money",
+        "intent": "dislike",
+        "level": "冲刺 7.0",
+        "trap": "吐槽闲置物品、冲动消费时的灵魂画面感短语！",
+        "examples": [
+          { "en": "Half the kitchen gadgets people buy online end up gathering dust.", "zh": "大家网上买的厨房小家电一大半最后都在吃灰。" },
+          { "en": "If something has been gathering dust for a year, I sell it secondhand.", "zh": "什么东西吃灰满一年我就挂二手出掉。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["society", "secondhand", ["pre-owned", "pre-loved", "vintage", "used"], "二手的、复古的", "口语/阅读", "Vintage clothing stores have surged in popularity among students.", "vintage 复古经典款"],
+      ["degree", "durable", ["long-lasting", "sturdy", "hard-wearing", "resilient"], "耐用的、耐穿的", "阅读/口语", "Hard-wearing canvas bags outlast dozens of flimsy plastic ones.", "flimsy 脆弱廉价一扯就烂的"],
+      ["money", "bargain", ["steal", "good deal", "discount", "markdown"], "便宜货、捡漏好价", "听力/口语", "Finding a like-new desk for fifty yuan was an absolute steal.", "an absolute steal 简直白捡一样划算"],
+      ["nature", "disposable", ["single-use", "throwaway", "short-lived", "wasteful"], "一次性的、用完即弃的", "阅读/写作", "Throwaway culture generates mountains of textile waste.", "throwaway culture 用完即扔的消费文化"],
+      ["society", "minimalism", ["simplicity", "decluttering", "conscious consumption", "restraint"], "极简主义、理性消费", "阅读/写作", "Conscious consumption focuses on quality over sheer quantity.", "quality over quantity 重质不重量"],
+      ["society", "donate", ["give away", "contribute", "hand down", "pass on"], "捐赠、转赠", "听力/口语", "Families often hand down baby strollers to younger cousins.", "hand down 代代相传/传给弟弟妹妹"],
+      ["problem", "overconsumption", ["excess", "materialism", "hoarding", "waste"], "过度消费、囤积", "阅读/写作", "Aggressive marketing fuels materialism among teenagers.", "materialism 物质主义"],
+      ["method", "repair", ["mend", "refurbish", "fix up", "patch"], "修补、翻修", "阅读/口语", "Repair cafés teach neighbors how to mend broken appliances.", "mend 修补衣物/关系"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w06_plain_1",
+        "category": "money",
+        "intent": "value",
+        "stiffChinese": "我宁愿稍微多花点钱买一个结实耐用的包，也不想买一堆廉价货最后全在衣柜里吃灰。",
+        "traps": ["用 I'd rather... than... 高分对比骨架", "用 built to last + gather dust"],
+        "plainChinese": "我宁愿多花点买个耐造的包，也不要买一堆便宜货放角落吃灰。",
+        "skeletonNote": "I'd rather invest in... than buy cheap stuff that ends up gathering dust。",
+        "blocks": ["I'd rather spend more", "on a bag that's built to last", "than buy cheap items", "that just end up", "gathering dust in my closet."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I prefer buying one durable bag rather than lots of cheap ones I'll never use.", "zh": "我更爱买一个耐用的包，而不是买一堆根本不用的便宜包。" },
+          { "level": "地道流畅版 (7.0)", "en": "I'd rather spend more on a bag that's built to last than buy cheap items that just end up gathering dust in my closet.", "zh": "我宁愿多花点买个结实耐造的包，也不想买一堆廉价货最后在衣柜里吃灰。" }
+        ],
+        "relatedCollocations": ["w06_col_4", "w06_col_5"]
+      },
+      {
+        "id": "w06_plain_2",
+        "category": "money",
+        "intent": "helpful",
+        "stiffChinese": "把闲置物品挂到二手平台既帮学生党省钱，又能给旧东西第二次生命、减少浪费。",
+        "traps": ["用 not only..., but also... 轻松串两条理由", "用 give old things a second life"],
+        "plainChinese": "买卖二手既省钱又能让旧物物尽其用。",
+        "skeletonNote": "Buying and selling secondhand items 作主语，后接 not only saves money, but also gives...",
+        "blocks": ["Buying secondhand items", "not only saves students", "a lot of money,", "but also gives old things", "a second life."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Trading used items saves students money and helps reduce unnecessary waste.", "zh": "交易二手物品既帮学生省钱又能减少不必要的浪费。" },
+          { "level": "地道流畅版 (7.0)", "en": "Buying secondhand items not only saves students a lot of money, but also gives old things a second life.", "zh": "买二手好物不仅替学生省了一大笔钱，还能给旧物第二次生命。" }
+        ],
+        "relatedCollocations": ["w06_col_1", "w06_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w06_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 一件买回来吃灰或二手淘到的东西",
+      "question": "Describe something you bought that you rarely use now (or bought secondhand).",
+      "questionZh": "描述一件你买回来很少用（或二手淘到超值）的东西",
+      "bullets": ["是什么 + 啥时候冲动买的（过去时！）", "为什么现在在吃灰（三分钟热度/不实用）", "你打算怎么处理（挂二手给它第二次生命）"],
+      "starters": ["I have to admit, I fell for impulse buying last year and bought...", "One thing currently gathering dust in my room is..."],
+      "targetChunks": ["resist impulse buying", "gather dust", "buy secondhand / pre-loved items", "give old things a second life"],
+      "modelPlain": "I have to admit, I failed to resist impulse buying during a flash sale last winter and ordered a fancy waffle maker. I used it twice, got tired of cleaning it, and ever since then it's been gathering dust in the kitchen. Next week I'm planning to list it on a secondhand app so it can get a second life with someone who actually loves baking."
+    }
+  },
+  {
+    "week": 7,
+    "theme": "时间管理与高效反拖延",
+    "summary": "本周专攻学习效率与拖延症话题，新增 5 条执行力语块、8 组时间管理剑雅同替词与实战练习。",
+    "collocations": [
+      {
+        "id": "w07_col_1",
+        "phrase": "break it down into bite-sized steps",
+        "blankSentence": "Big essays feel less scary once you ____ them down into small steps.",
+        "answer": "break",
+        "meaning": "把大任务拆成一口能吃下的小步",
+        "category": "study",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "bite-sized = 一口大小的/超轻量的，形容拆解学习目标超形象！",
+        "examples": [
+          { "en": "Breaking exam prep down into bite-sized daily goals makes it easy to stick to.", "zh": "把备考拆成每天一小口的目标，坚持起来轻松多了。" },
+          { "en": "Whenever I feel overwhelmed, I break the project down into ten-minute tasks.", "zh": "一觉得任务太大压力大，我就拆成十分钟的小步。" }
+        ]
+      },
+      {
+        "id": "w07_col_2",
+        "phrase": "beat the deadline / stay ahead of deadlines",
+        "blankSentence": "Finishing my draft two days early lets me ____ the deadline stress-free.",
+        "answer": "beat",
+        "meaning": "赶在截止期之前轻松搞定",
+        "category": "study",
+        "intent": "busy",
+        "level": "保底 6.0",
+        "trap": "meet a deadline 赶上死线；beat a deadline 提前搞定死线。",
+        "examples": [
+          { "en": "Our group worked smoothly and managed to beat the deadline by a day.", "zh": "我们小组配合超顺，提前一天搞定了截止任务。" },
+          { "en": "Setting mini deadlines for myself stops last-minute panic.", "zh": "给自己设小节点能避免最后一刻抓狂。" }
+        ]
+      },
+      {
+        "id": "w07_col_3",
+        "phrase": "get the ball rolling",
+        "blankSentence": "Starting is the hardest part—just five minutes of work gets the ____ rolling.",
+        "answer": "ball",
+        "meaning": "迈出第一步、先让事情转起来",
+        "category": "study",
+        "intent": "habit",
+        "level": "冲刺 7.0",
+        "trap": "治拖延症口语神短语：Once you get the ball rolling, it's easy to keep going。",
+        "examples": [
+          { "en": "Writing just three bullet points gets the ball rolling on any essay.", "zh": "先随手写三条提纲就能把整篇作文启动起来。" },
+          { "en": "Who wants to get the ball rolling with our group presentation?", "zh": "谁先来给咱们小组展示开个头？" }
+        ]
+      },
+      {
+        "id": "w07_col_4",
+        "phrase": "juggle multiple tasks",
+        "blankSentence": "Final-year students often have to ____ internships, classes, and IELTS prep.",
+        "answer": "juggle",
+        "meaning": "同时兼顾好几摊事（像抛杂耍球一样）",
+        "category": "stress",
+        "intent": "busy",
+        "level": "冲刺 7.0",
+        "trap": "juggle A, B, and C，比 do many things at the same time 生动太多！",
+        "examples": [
+          { "en": "Working parents juggle full-time jobs and family life every single day.", "zh": "职场父母每天都要同时兼顾全职工作和家庭。" },
+          { "en": "Using a calendar app helps me juggle classes and part-time tutoring.", "zh": "用日历软件帮我把上课和兼职家教安排得明明白白。" }
+        ]
+      },
+      {
+        "id": "w07_col_5",
+        "phrase": "tick things off my to-do list",
+        "blankSentence": "Nothing feels more satisfying than ____ tasks off my daily to-do list.",
+        "answer": "ticking",
+        "meaning": "把待办清单里的事一项项划掉打勾",
+        "category": "likes",
+        "intent": "like",
+        "level": "保底 6.0",
+        "trap": "英式用 tick off，美式常用 check off，两个都超级地道！",
+        "examples": [
+          { "en": "Ticking three small goals off my list every morning boosts my motivation.", "zh": "每天早上把清单上三件小事划掉，干劲立马就上来了。" },
+          { "en": "I write down my top priorities the night before so I can check them off early.", "zh": "我前一晚列好重点待办，第二天一早就挨个划勾。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["study", "procrastinate", ["put off", "delay", "stall", "drag one's feet"], "拖延、磨蹭", "口语/阅读", "People often drag their feet when a goal feels too vague.", "drag one's feet 拖拖拉拉不情愿动"],
+      ["study", "prioritize", ["rank", "put first", "focus on essentials", "triage"], "分轻重缓急", "阅读/写作", "Successful teams prioritize high-impact tasks over minor chores.", "priority 优先事项"],
+      ["study", "organized", ["methodical", "systematic", "structured", "tidy"], "有条理的", "阅读/口语", "A methodical study plan prevents last-minute cramming.", "cramming 考前临时抱佛脚"],
+      ["study", "multitask", ["juggle", "handle simultaneously", "split focus", "balance"], "多线程兼顾", "阅读/口语", "Studies show constant multitasking actually slows people down.", "split focus 分散精力"],
+      ["time", "efficient", ["time-saving", "productive", "streamlined", "well-paced"], "高效的、省时的", "阅读/写作", "Batching similar errands is a super time-saving habit.", "batch 批量集中处理"],
+      ["mind", "discipline", ["self-control", "willpower", "consistency", "grit"], "自律、毅力", "阅读/口语", "Daily routines rely less on willpower and more on easy cues.", "grit 坚韧毅力"],
+      ["problem", "hectic", ["chaotic", "frantic", "packed", "nonstop"], "忙乱的、脚不沾地的", "口语/阅读", "My weekday mornings are usually pretty hectic.", "hectic schedule 排得爆满的日程"],
+      ["study", "review", ["revise", "revisit", "brush up on", "reinforce"], "复习、重温", "口语/听力", "I spend ten minutes brushing up on old notes before sleep.", "brush up on 温习捡回生疏的技能"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w07_plain_1",
+        "category": "study",
+        "intent": "helpful",
+        "stiffChinese": "把一个大任务拆分成容易上手的小步骤，先动起来五分钟，往往就能把拖延症治好大半。",
+        "traps": ["用 break it down into bite-sized steps + get the ball rolling"],
+        "plainChinese": "把大活拆成小步、先干五分钟让球滚起来，就不爱拖延了。",
+        "skeletonNote": "Breaking a big task down into... 动名词主语 + gets the ball rolling。",
+        "blocks": ["Breaking a big project down", "into bite-sized steps", "gets the ball rolling", "and stops me from", "putting things off."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Splitting a big job into small steps makes it much easier to start and stops me from delaying.", "zh": "把大任务拆成小步骤更容易开头，也让我不爱拖着了。" },
+          { "level": "地道流畅版 (7.0)", "en": "Breaking a big project down into bite-sized steps gets the ball rolling and stops me from putting things off.", "zh": "把大项目拆成一口能吃下的小步能帮我立刻启动，再也不爱拖延。" }
+        ],
+        "relatedCollocations": ["w07_col_1", "w07_col_3"]
+      },
+      {
+        "id": "w07_plain_2",
+        "category": "stress",
+        "intent": "busy",
+        "stiffChinese": "尽管这学期我要同时兼顾上课和备考，每天把待办清单上的小目标逐一打勾还是特别有成就感。",
+        "traps": ["别用 Even though...but...", "用 juggle + ticking things off my to-do list"],
+        "plainChinese": "虽然要同时忙上课和考试，但把待办清单一项项划掉真的超爽。",
+        "skeletonNote": "Even though I'm juggling..., ticking tasks off my list feels super rewarding。",
+        "blocks": ["Even though I'm juggling", "classes and exam prep,", "ticking small goals off", "my to-do list", "feels super rewarding."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Even though I'm busy with school and test prep, finishing items on my checklist feels really good.", "zh": "虽然忙上学又忙备考，但把清单上的事做完感觉特别棒。" },
+          { "level": "地道流畅版 (7.0)", "en": "Even though I'm juggling classes and exam prep, ticking small goals off my to-do list feels super rewarding.", "zh": "虽然要同时兼顾上课和备考，把待办清单上的小目标一项项打勾特别有成就感。" }
+        ],
+        "relatedCollocations": ["w07_col_4", "w07_col_5"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w07_spk_1",
+      "part": "Part 1",
+      "topic": "本周特辑 · 时间管理与待办清单",
+      "question": "How do you usually organize your time when you have a busy week?",
+      "questionZh": "一周特别忙的时候，你通常怎么安排自己的时间？",
+      "bullets": ["说自己用手机备忘录或小清单", "讲怎么拆解任务（拆成小步、先干 5 分钟）", "分享划勾打完的爽感"],
+      "starters": ["Whenever I'm juggling a lot of tasks, I rely on a simple checklist...", "I'm a big fan of breaking big jobs down into bite-sized steps..."],
+      "targetChunks": ["juggle multiple tasks", "break it down into bite-sized steps", "get the ball rolling", "tick things off my to-do list"],
+      "modelPlain": "Whenever I'm juggling classes and deadlines, I write down three main priorities the night before. If a project looks overwhelming, I break it down into bite-sized steps just to get the ball rolling. Honestly, ticking things off my to-do list one by one keeps me motivated and helps me beat every deadline."
+    }
+  },
+  {
+    "week": 8,
+    "theme": "跨文化旅行与独自出行",
+    "summary": "本周带来独自旅行与跨文化体验高分表达，新增 5 条旅游语块、8 组文化/旅行同替词群与真题练习。",
+    "collocations": [
+      {
+        "id": "w08_col_1",
+        "phrase": "travel light",
+        "blankSentence": "I've learned to ____ light—just one carry-on backpack for a whole week.",
+        "answer": "travel",
+        "meaning": "轻装简行（不带大箱子累赘）",
+        "category": "places",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "light 这里作副词，直接说 travel light / pack light！",
+        "examples": [
+          { "en": "Traveling light saves me from waiting at the baggage carousel.", "zh": "轻装出行省得我在行李转盘前干等。" },
+          { "en": "Once you learn to pack light, hopping on trains feels effortless.", "zh": "学会轻装收拾行李后，赶火车坐高铁轻松多了。" }
+        ]
+      },
+      {
+        "id": "w08_col_2",
+        "phrase": "immerse myself in the local culture",
+        "blankSentence": "Staying at a family-run guesthouse helped me ____ myself in the local culture.",
+        "answer": "immerse",
+        "meaning": "深度沉浸体验当地文化",
+        "category": "places",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "固定搭配 immerse myself in + 文化/语言/音乐。",
+        "examples": [
+          { "en": "Eating at morning markets is my favorite way to immerse myself in local culture.", "zh": "逛早市吃早点是我沉浸体验当地文化最爱的方式。" },
+          { "en": "Living abroad for a semester let her immerse herself in Spanish.", "zh": "出国交换一学期让她彻底沉浸在西语环境里。" }
+        ]
+      },
+      {
+        "id": "w08_col_3",
+        "phrase": "experience culture shock",
+        "blankSentence": "It's totally normal to ____ a bit of culture shock during your first month abroad.",
+        "answer": "experience",
+        "meaning": "感受到文化冲击、刚到异地不太习惯",
+        "category": "people",
+        "intent": "past",
+        "level": "保底 6.0",
+        "trap": "culture shock 不可数，前面可加 a bit of / mild。",
+        "examples": [
+          { "en": "I experienced mild culture shock when shops closed at 6 p.m. in Europe.", "zh": "看到欧洲商店下午六点就关门时我真有点文化冲击。" },
+          { "en": "Talking with other exchange students helped ease my culture shock.", "zh": "跟其他交换生聊聊天让我很快适应了文化差异。" }
+        ]
+      },
+      {
+        "id": "w08_col_4",
+        "phrase": "call the shots / set my own pace",
+        "blankSentence": "The best part about solo travel is getting to set my own ____.",
+        "answer": "pace",
+        "meaning": "按自己的节奏安排（想睡懒觉就睡、想逛就逛）",
+        "category": "places",
+        "intent": "like",
+        "level": "冲刺 7.0",
+        "trap": "聊独自旅行优势时，set my own pace 简直是考官最爱听的大白话！",
+        "examples": [
+          { "en": "Traveling alone lets me set my own pace without compromising with anyone.", "zh": "独自旅游让我完全按自己节奏走，不用迁就别人。" },
+          { "en": "I prefer setting a slow pace instead of rushing through five landmarks a day.", "zh": "我更喜欢慢节奏逛，而不是一天赶五个景点。" }
+        ]
+      },
+      {
+        "id": "w08_col_5",
+        "phrase": "get lost in a good way",
+        "blankSentence": "Sometimes the highlight of a trip is getting ____ in a charming old town.",
+        "answer": "lost",
+        "meaning": "惬意地迷路闲逛（发现意外惊喜）",
+        "category": "places",
+        "intent": "relax",
+        "level": "保底 6.0",
+        "trap": "加上 in a good way 语气活泼幽默，考官听了会笑！",
+        "examples": [
+          { "en": "We put our phones away and got lost in the old quarter in the best way.", "zh": "我们把手机收起来，在老城区痛痛快快地迷了回小路。" },
+          { "en": "Don't panic if you wander off route—getting a little lost often leads to hidden gems.", "zh": "走偏了别慌，稍微迷点路往往能撞见宝藏小店。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["places", "abroad", ["overseas", "foreign", "international", "far-flung"], "海外的、遥远的", "听力/阅读", "Airfare to far-flung islands has grown more accessible.", "far-flung 遥远偏僻的"],
+      ["society", "hospitality", ["warmth", "welcome", "generosity", "friendliness"], "热情好客", "口语/阅读", "The guesthouse host won us over with genuine hospitality.", "hospitality industry 酒店餐饮旅游业"],
+      ["places", "souvenir", ["keepsake", "memento", "token", "local craft"], "纪念品", "口语/听力", "I'd rather buy handmade local crafts than mass-produced souvenirs.", "keepsake / memento 珍藏纪念物"],
+      ["society", "custom", ["etiquette", "tradition", "ritual", "convention"], "风俗、礼仪", "阅读/口语", "Learning basic dining etiquette shows respect for local hosts.", "etiquette 社交礼仪"],
+      ["places", "destination", ["hotspot", "retreat", "stopover", "getaway"], "目的地、度假胜地", "听力/阅读", "Kyoto remains a top cultural destination in spring.", "retreat 隐居清幽度假地"],
+      ["mind", "independent", ["self-reliant", "autonomous", "resourceful", "self-sufficient"], "独立的、自立的", "阅读/写作", "Navigating foreign train stations makes travelers more self-reliant.", "self-reliant 靠自己解决问题的"],
+      ["places", "remote", ["isolated", "secluded", "out-of-the-way", "faraway"], "偏远的、清幽的", "阅读/口语", "They stayed in a secluded mountain cabin far from highways.", "secluded 隐蔽清幽的（褒义！）"],
+      ["society", "language barrier", ["miscommunication", "communication gap", "hurdle", "misunderstanding"], "语言障碍", "口语/阅读", "Translation apps have shrunk the language barrier for travelers.", "shrink 缩小/减少"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w08_plain_1",
+        "category": "places",
+        "intent": "like",
+        "stiffChinese": "独自旅行最吸引我的一点就是可以完全按自己的节奏走，不用为了迁就同行人而赶行程。",
+        "traps": ["用 What I love most about... is that...", "用 set my own pace"],
+        "plainChinese": "一个人旅游我最爱的就是能按自己节奏慢慢逛，不用赶场迁就别人。",
+        "skeletonNote": "What I love most about traveling solo is that I can set my own pace。",
+        "blocks": ["What I love most", "about traveling solo", "is that I can", "set my own pace", "and never feel rushed."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "The best thing about traveling alone is that I decide when to wake up and where to go.", "zh": "一个人旅游最棒的就是啥时候起、去哪儿全听我自己的。" },
+          { "level": "地道流畅版 (7.0)", "en": "What I love most about traveling solo is that I can set my own pace and never feel rushed.", "zh": "独自旅行我最爱的一点就是能完全按自己的节奏走，从不觉得赶。" }
+        ],
+        "relatedCollocations": ["w08_col_4"]
+      },
+      {
+        "id": "w08_plain_2",
+        "category": "places",
+        "intent": "change",
+        "stiffChinese": "轻装简行并住在当地民宿里，让我能深度沉浸体验当地文化，比跟团走马观花有意思多了。",
+        "traps": ["用 travel light + immerse myself in local culture"],
+        "plainChinese": "轻装出门住本地民宿能深度感受当地文化，比跟团好玩多了。",
+        "skeletonNote": "Traveling light and staying in local guesthouses 开头，接 lets me immerse myself in...",
+        "blocks": ["Traveling light and", "staying at local guesthouses", "lets me immerse myself", "in the local culture", "way more than tour groups."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Packing light and staying with locals helps me experience real local life better than joining a tour group.", "zh": "轻装出门住当地人家比跟团更能体验真实本地生活。" },
+          { "level": "地道流畅版 (7.0)", "en": "Traveling light and staying at local guesthouses lets me immerse myself in the local culture way more than tour groups.", "zh": "轻装出行住当地民宿让我深度沉浸当地文化，比跟团好玩太多了。" }
+        ],
+        "relatedCollocations": ["w08_col_1", "w08_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w08_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 一次难忘的独自/自由行",
+      "question": "Describe a memorable trip you took to another city or country.",
+      "questionZh": "描述一次让你难忘的异地或出国旅行",
+      "bullets": ["去了哪儿、怎么打包的（轻装出行！）", "遇到什么新鲜体验（当地文化/小文化冲击/惬意迷路）", "为什么至今难忘（开阔眼界、学会独立）"],
+      "starters": ["Last summer, I packed light and took my very first solo trip to...", "One trip that completely opened my eyes was..."],
+      "targetChunks": ["travel light", "set my own pace", "immerse myself in the local culture", "open my eyes to"],
+      "modelPlain": "Last summer, I packed light with just one backpack and took my first solo trip to Dali. What I loved most about going alone was getting to set my own pace—some mornings I slept in, and other days I wandered aimlessly around local markets to immerse myself in the local culture. It pushed me out of my comfort zone and really opened my eyes to how relaxed life outside big cities can be."
+    }
+  }
+]
