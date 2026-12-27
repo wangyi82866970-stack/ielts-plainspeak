@@ -1,0 +1,1082 @@
+[
+  {
+    "week": 9,
+    "theme": "音乐现场、播客与审美偏好",
+    "summary": "本周上新音乐、播客与艺术表达包：5 条文艺日常语块、8 组艺术/音乐同替词群与实战口语题。",
+    "collocations": [
+      {
+        "id": "w09_col_1",
+        "phrase": "have a song on repeat",
+        "blankSentence": "I've had that indie track on ____ all week while commuting.",
+        "answer": "repeat",
+        "meaning": "单曲循环停不下来",
+        "category": "likes",
+        "intent": "like",
+        "level": "保底 6.0",
+        "trap": "固定用介词 on：have / put a song on repeat！",
+        "examples": [
+          { "en": "Whenever I find a great acoustic song, I keep it on repeat for days.", "zh": "一发现好听的木吉他歌我能单曲循环好几天。" },
+          { "en": "That upbeat chorus is so catchy I've had it on repeat all morning.", "zh": "副歌太洗脑了我一整个早上都在循环。" }
+        ]
+      },
+      {
+        "id": "w09_col_2",
+        "phrase": "have an electric atmosphere",
+        "blankSentence": "Watching a band play live has an ____ atmosphere you just can't get through headphones.",
+        "answer": "electric",
+        "meaning": "现场气氛炸裂、燃爆全场",
+        "category": "places",
+        "intent": "crowd",
+        "level": "冲刺 7.0",
+        "trap": "electric 形容演唱会、体育赛事现场激动人心的氛围，7.5 绝配词！",
+        "examples": [
+          { "en": "When the whole stadium sang along, the atmosphere was simply electric.", "zh": "全场大合唱那一刻气氛简直燃爆了。" },
+          { "en": "Live music nights give the small pub an electric energy.", "zh": "现场乐队演出让小酒馆气氛特别燃。" }
+        ]
+      },
+      {
+        "id": "w09_col_3",
+        "phrase": "be right in the background",
+        "blankSentence": "I like soft lo-fi music playing softly in the ____ while I read.",
+        "answer": "background",
+        "meaning": "当背景音轻轻放着（聊学习听歌/播客超自然）",
+        "category": "study",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "in the background，别忘了冠词 the。",
+        "examples": [
+          { "en": "Having gentle piano music in the background blocks out street noise.", "zh": "放点轻柔钢琴当背景音能盖住马路噪音。" },
+          { "en": "I put English podcasts on in the background while cooking dinner.", "zh": "做晚饭时我把英文播客放着当背景磨耳朵。" }
+        ]
+      },
+      {
+        "id": "w09_col_4",
+        "phrase": "strike a chord with me",
+        "blankSentence": "Her lyrics about growing up away from home really struck a ____ with me.",
+        "answer": "chord",
+        "meaning": "戳中我的心弦、引起强烈共鸣",
+        "category": "likes",
+        "intent": "like",
+        "level": "冲刺 7.0",
+        "trap": "strike 的过去式是 struck；聊电影、书、歌词都绝杀！",
+        "examples": [
+          { "en": "That documentary struck a chord with almost everyone in our class.", "zh": "那部纪录片戳中了我们班几乎所有人的共鸣。" },
+          { "en": "Simple honest songs strike a deeper chord than flashy pop hits.", "zh": "质朴走心的歌比花哨神曲更能打动人心。" }
+        ]
+      },
+      {
+        "id": "w09_col_5",
+        "phrase": "have eclectic taste in music",
+        "blankSentence": "I don't stick to one genre—I have pretty ____ taste in music.",
+        "answer": "eclectic",
+        "meaning": "审美/音乐品味涉猎超广（啥风格都听）",
+        "category": "likes",
+        "intent": "opinion",
+        "level": "冲刺 7.0",
+        "trap": "读作 /ɪˈklektɪk/，如果觉得难念，大白话可说 I listen to a bit of everything！",
+        "examples": [
+          { "en": "My playlist jumps from classical piano to hip-hop—I have eclectic taste.", "zh": "我的歌单从古典钢琴跳到嘻哈，啥风格都听。" },
+          { "en": "Streaming apps helped me develop a wider taste in world music.", "zh": "流媒体软件让我接触了更广的世界音乐。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["likes", "catchy", ["memorable", "infectious", "upbeat", "melodic"], "朗朗上口、洗脑好听的", "口语/阅读", "The song has an infectious rhythm that makes people tap their feet.", "infectious 极具感染力的"],
+      ["likes", "moving / touching", ["heartwarming", "poignant", "emotional", "inspiring"], "感人的、触动人心的", "口语/阅读", "The film ends on a heartwarming note about family.", "poignant 深刻动人略带感伤的"],
+      ["method", "artistic", ["aesthetic", "expressive", "creative", "visual"], "艺术的、审美的", "阅读/写作", "Public murals add aesthetic charm to plain concrete walls.", "aesthetic 美学的/审美的"],
+      ["places", "venue", ["hall", "arena", "stage", "auditorium"], "演出场馆", "听力/阅读", "The newly built auditorium seats over two thousand guests.", "venue 活动/演出场地（听力超高频！）"],
+      ["society", "audience", ["spectators", "listeners", "attendees", "crowd"], "观众、听众", "听力/阅读", "The keynote speaker held the attendees' attention effortlessly.", "spectator 体育赛事观众；audience 剧场/音乐会观众"],
+      ["likes", "masterpiece", ["classic", "gem", "standout", "landmark work"], "杰作、经典之作", "阅读/口语", "That 1990s animated film remains a timeless classic.", "timeless 历久弥新不过时的"],
+      ["mind", "soothing", ["calming", "mellow", "gentle", "relaxing"], "舒缓疗愈的", "口语/阅读", "Mellow acoustic guitar music helps me wind down before bed.", "mellow 柔和醇厚的"],
+      ["method", "perform", ["stage", "put on a show", "headline", "improvise"], "演出、即兴演奏", "听力/阅读", "Jazz musicians often improvise solos live on stage.", "improvise 即兴发挥"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w09_plain_1",
+        "category": "likes",
+        "intent": "like",
+        "stiffChinese": "这首歌关于离家打拼的歌词深深打动了我，这周我在通勤路上一直单曲循环停不下来。",
+        "traps": ["用 strike a chord with me + have a song on repeat"],
+        "plainChinese": "这首歌的歌词太戳我心了，这周坐地铁我天天单曲循环。",
+        "skeletonNote": "The lyrics really struck a chord with me, so I've had it on repeat all week。",
+        "blocks": ["The lyrics of that song", "really struck a chord with me,", "so I've had it on repeat", "on the subway", "all week long."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "That song's lyrics really touched my heart, so I've been listening to it over and over all week.", "zh": "那首歌词特别打动我，我这周反复听了好多遍。" },
+          { "level": "地道流畅版 (7.0)", "en": "The lyrics of that song really struck a chord with me, so I've had it on repeat on the subway all week long.", "zh": "那首歌的歌词深深戳中了我，这周地铁上我一直在单曲循环。" }
+        ],
+        "relatedCollocations": ["w09_col_4", "w09_col_1"]
+      },
+      {
+        "id": "w09_plain_2",
+        "category": "places",
+        "intent": "crowd",
+        "stiffChinese": "看演唱会现场那种全场大合唱的炸裂氛围，是在家戴着耳机听歌永远体会不到的。",
+        "traps": ["用 an electric atmosphere + that you can't get through headphones"],
+        "plainChinese": "去现场听歌那种超燃的气氛，戴耳机根本体验不到。",
+        "skeletonNote": "Going to a live concert has an electric atmosphere + that you just can't get...",
+        "blocks": ["Going to a live concert", "has an electric atmosphere", "that you just can't get", "from listening through headphones", "at home."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Live concerts have an exciting energy that feels totally different from listening at home.", "zh": "现场演唱会那种激动氛围跟在家听完全不一样。" },
+          { "level": "地道流畅版 (7.0)", "en": "Going to a live concert has an electric atmosphere that you just can't get from listening through headphones at home.", "zh": "看现场演唱会有种炸裂氛围，是在家戴耳机永远体会不到的。" }
+        ],
+        "relatedCollocations": ["w09_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w09_spk_1",
+      "part": "Part 1",
+      "topic": "本周特辑 · 音乐与日常听歌",
+      "question": "What kind of music do you usually listen to?",
+      "questionZh": "你平时通常听什么类型的音乐？",
+      "bullets": ["说自己涉猎广，按心情切换（it depends on my mood）", "学习时听轻柔背景音，通勤听抓耳欢快歌", "提一句最近单曲循环的一首歌"],
+      "starters": ["Well, I listen to a bit of everything depending on my mood...", "When I'm studying, I like soft music in the background, whereas..."],
+      "targetChunks": ["be right in the background", "have a song on repeat", "strike a chord with me", "lift my mood"],
+      "modelPlain": "Well, I listen to a bit of everything depending on my mood. When I'm studying, I like mellow lo-fi music playing softly in the background so I can stay focused. On the subway, though, I love upbeat indie songs that lift my mood—once a track strikes a chord with me, I'll have it on repeat for days."
+    }
+  },
+  {
+    "week": 10,
+    "theme": "户外徒步、运动与精力管理",
+    "summary": "本周主打户外运动与精力续航，新增 5 条运动语块、8 组体能/自然活动剑雅同替词群与口语练题。",
+    "collocations": [
+      {
+        "id": "w10_col_1",
+        "phrase": "work up a good sweat",
+        "blankSentence": "A brisk thirty-minute run is plenty to ____ up a good sweat.",
+        "answer": "work",
+        "meaning": "痛痛快快出透一身汗",
+        "category": "stress",
+        "intent": "relax",
+        "level": "冲刺 7.0",
+        "trap": "动词用 work up，聊运动解压超带感！",
+        "examples": [
+          { "en": "Working up a good sweat after sitting all day feels amazing.", "zh": "坐了一整天去痛快出透一身汗太爽了。" },
+          { "en": "Even a quick badminton match gets me working up a sweat.", "zh": "哪怕打会儿羽毛球也能出透一身汗。" }
+        ]
+      },
+      {
+        "id": "w10_col_2",
+        "phrase": "boost my energy levels",
+        "blankSentence": "Surprisingly, light exercise actually ____ my energy levels instead of tiring me out.",
+        "answer": "boosts",
+        "meaning": "拉满我的精力、让我更有精神",
+        "category": "stress",
+        "intent": "helpful",
+        "level": "保底 6.0",
+        "trap": "energy levels 常用复数，自然又像母语者。",
+        "examples": [
+          { "en": "A ten-minute walk after lunch boosts my energy levels for the whole afternoon.", "zh": "午饭后走十分钟整个下午精神都特别足。" },
+          { "en": "Sleeping seven hours straight does wonders for my energy levels.", "zh": "睡够七小时对精力恢复有奇效。" }
+        ]
+      },
+      {
+        "id": "w10_col_3",
+        "phrase": "be out of breath",
+        "blankSentence": "When I first started jogging, I was completely out of ____ after five minutes.",
+        "answer": "breath",
+        "meaning": "气喘吁吁、上气不接下气",
+        "category": "stress",
+        "intent": "past",
+        "level": "保底 6.0",
+        "trap": "讲从运动菜鸟一步步进步时，用 out of breath 开头特别真实！",
+        "examples": [
+          { "en": "Climbing four flights of stairs used to leave me totally out of breath.", "zh": "以前爬四层楼我都累得上气不接下气。" },
+          { "en": "We reached the mountain lookout out of breath, yet the view was worth it.", "zh": "我们气喘吁吁爬到山顶观景台，但风景真值了。" }
+        ]
+      },
+      {
+        "id": "w10_col_4",
+        "phrase": "hit the trails",
+        "blankSentence": "Whenever autumn arrives, my friends and I love to ____ the trails outside the city.",
+        "answer": "hit",
+        "meaning": "去山野步道徒步撒欢",
+        "category": "places",
+        "intent": "like",
+        "level": "冲刺 7.0",
+        "trap": "对比 hit the gym（去健身房）、hit the trails（去徒步）、hit the road（出发上路）！",
+        "examples": [
+          { "en": "Hitting the trails on Saturday morning is my favorite escape from city noise.", "zh": "周六一早去山里徒步是我逃离城市噪音最爱的方式。" },
+          { "en": "Make sure you wear sturdy shoes before hitting rocky trails.", "zh": "去走石子山路前一定要穿结实的鞋。" }
+        ]
+      },
+      {
+        "id": "w10_col_5",
+        "phrase": "build up my stamina",
+        "blankSentence": "Swimming twice a week gradually helped me ____ up my stamina.",
+        "answer": "build",
+        "meaning": "慢慢练出耐力和体能",
+        "category": "study",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "stamina = 耐力/持久体能，运动健康类雅思高分词！",
+        "examples": [
+          { "en": "It took two months of steady jogging to build up my stamina for a 5K.", "zh": "坚持慢跑俩月我才练出跑五公里的耐力。" },
+          { "en": "Building up stamina takes patience, not one crazy workout.", "zh": "练耐力靠的是耐心坚持，不是一天猛练。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["stress", "exercise", ["workout", "physical activity", "training", "cardio"], "锻炼、有氧运动", "口语/阅读", "Moderate cardio three times a week lowers resting heart rate.", "cardio 有氧运动（跑步/游泳/骑行）"],
+      ["stress", "stamina", ["endurance", "vitality", "fitness", "resilience"], "耐力、活力", "阅读/口语", "Long-distance cycling demands strong mental endurance.", "endurance 持久耐力"],
+      ["mind", "energetic", ["vibrant", "refreshed", "invigorated", "lively"], "精力充沛的", "口语/阅读", "Cold mountain air left all of us feeling invigorated.", "invigorated 神清气爽充满活力的"],
+      ["places", "trail", ["footpath", "track", "route", "ridge"], "步道、山径", "听力/阅读", "Wooden signposts mark every fork along the forest trail.", "footpath 徒步小径（听力户外题高频）"],
+      ["method", "stretch / warm up", ["loosen up", "limber up", "cool down", "pace oneself"], "热身、拉伸、控制节奏", "口语/阅读", "Pacing yourself early prevents burning out halfway.", "pace oneself 控制好节奏别一上来冲太猛"],
+      ["stress", "injury", ["strain", "sprain", "soreness", "fatigue"], "拉伤、扭伤、酸痛", "听力/口语", "Proper shoes protect runners from ankle sprains.", "sprain 扭伤；soreness 肌肉酸痛"],
+      ["mind", "outdoor", ["open-air", "al fresco", "nature-based", "in the wild"], "户外的、露天的", "口语/阅读", "Open-air parks encourage families to stay active together.", "al fresco 露天用餐/户外活动"],
+      ["degree", "steep / tough", ["strenuous", "demanding", "rigorous", "brisk"], "费力的、轻快的", "阅读/口语", "Even a brisk twenty-minute walk counts as solid exercise.", "strenuous 剧烈费力的；brisk 轻快健步的"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w10_plain_1",
+        "category": "stress",
+        "intent": "change",
+        "stiffChinese": "我刚开始慢跑时跑五分钟就上气不接下气，但坚持两个月后慢慢练出了耐力，整天精力都更足了。",
+        "traps": ["用 be out of breath + build up my stamina + boost my energy levels"],
+        "plainChinese": "刚跑步时五分钟就喘得不行，坚持俩月耐力上来了，白天精力足多了。",
+        "skeletonNote": "When I first started jogging, I was out of breath..., but sticking to it helped me...",
+        "blocks": ["When I first started jogging,", "I was out of breath fast,", "but sticking to it helped me", "build up my stamina", "and boost my energy levels."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "When I began running, I got tired super fast, but after two months I grew much stronger and more energetic.", "zh": "刚学跑步我累得贼快，坚持俩月后体力好多了也更有精神。" },
+          { "level": "地道流畅版 (7.0)", "en": "When I first started jogging, I was out of breath fast, but sticking to it helped me build up my stamina and boost my energy levels.", "zh": "刚开始慢跑我很快就气喘吁吁，但坚持下来帮我练出了耐力，精力也充沛多了。" }
+        ],
+        "relatedCollocations": ["w10_col_3", "w10_col_5", "w10_col_2"]
+      },
+      {
+        "id": "w10_plain_2",
+        "category": "places",
+        "intent": "relax",
+        "stiffChinese": "周末去郊外步道徒步痛快出透一身汗，比一整天窝在空调房里刷手机解乏多了。",
+        "traps": ["用 hit the trails + work up a good sweat"],
+        "plainChinese": "周末进山走步道出透一身汗，比宅家吹空调刷手机爽多了。",
+        "skeletonNote": "Hitting the trails and working up a good sweat beats...",
+        "blocks": ["Hitting the trails on weekends", "and working up a good sweat", "beats scrolling on my phone", "indoors", "any day of the week."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Going hiking outdoors and sweating feels way more refreshing than staying inside on my phone.", "zh": "去户外爬山出出汗比待在屋里刷手机清爽多了。" },
+          { "level": "地道流畅版 (7.0)", "en": "Hitting the trails on weekends and working up a good sweat beats scrolling on my phone indoors any day of the week.", "zh": "周末去步道徒步痛快出透一身汗，完胜宅在屋里刷手机。" }
+        ],
+        "relatedCollocations": ["w10_col_4", "w10_col_1"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w10_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 一项让你精力变好的户外活动",
+      "question": "Describe an outdoor activity you enjoy doing to stay healthy.",
+      "questionZh": "描述一项你喜欢用来保持健康的户外活动",
+      "bullets": ["是什么活动（徒步/慢跑/骑行）+ 多久一次", "刚开始的体验（有点喘/不习惯）", "现在带来的好处（出汗解压、练出耐力、精力充沛）"],
+      "starters": ["One outdoor activity I've really got into lately is hitting local hiking trails...", "When I first tried jogging outdoors, I was out of breath after five minutes..."],
+      "targetChunks": ["hit the trails", "work up a good sweat", "be out of breath", "build up my stamina"],
+      "modelPlain": "One outdoor activity I've really got into lately is hitting the hiking trails just outside my city on weekends. When I first started, even a gentle uphill climb left me totally out of breath. Still, I stuck to it and gradually built up my stamina. Now working up a good sweat in the fresh mountain air clears my head and boosts my energy levels for the whole week."
+    }
+  },
+  {
+    "week": 11,
+    "theme": "理想家居、租房与生活空间",
+    "summary": "本周覆盖居住空间、装修与室友生活，新增 5 条居家语块、8 组住房/家居剑雅同替词群与实战练题。",
+    "collocations": [
+      {
+        "id": "w11_col_1",
+        "phrase": "let in plenty of natural light",
+        "blankSentence": "My dream apartment has big windows that ____ in plenty of natural light.",
+        "answer": "let",
+        "meaning": "采光超好、洒满自然阳光",
+        "category": "places",
+        "intent": "crowd",
+        "level": "保底 6.0",
+        "trap": "聊理想房子/最喜欢的房间必用大白话！",
+        "examples": [
+          { "en": "South-facing windows let in plenty of natural light all winter.", "zh": "朝南的大窗户整个冬天采光都超级好。" },
+          { "en": "Bright rooms that let in natural light immediately lift my mood.", "zh": "采光通透的屋子一看就让人心情变好。" }
+        ]
+      },
+      {
+        "id": "w11_col_2",
+        "phrase": "make a space feel like home",
+        "blankSentence": "Adding a few green plants and warm lamps really makes a rental ____ like home.",
+        "answer": "feel",
+        "meaning": "把空间布置得有家的温馨感",
+        "category": "places",
+        "intent": "like",
+        "level": "保底 6.0",
+        "trap": "超温暖的母语者句型，聊租房、宿舍改造绝配！",
+        "examples": [
+          { "en": "Hanging framed photos from my trips made my dorm feel like home.", "zh": "把旅行照片挂上墙，宿舍一下就有家的感觉了。" },
+          { "en": "A soft rug and warm lighting can make even a tiny studio feel like home.", "zh": "一块软地毯加暖光灯能让小开间也超有家的味道。" }
+        ]
+      },
+      {
+        "id": "w11_col_3",
+        "phrase": "split the rent and bills",
+        "blankSentence": "Living with a tidy roommate lets me ____ the rent and utility bills.",
+        "answer": "split",
+        "meaning": "平摊房租和水电费",
+        "category": "money",
+        "intent": "value",
+        "level": "保底 6.0",
+        "trap": "utility bills = 水电燃气费（听力租房高频词！）",
+        "examples": [
+          { "en": "Splitting the rent made it affordable to live right near the subway.", "zh": "合租摊分房租后，住地铁旁也完全负担得起了。" },
+          { "en": "We split grocery and internet bills evenly every month.", "zh": "我们每个月平摊买菜钱和网费。" }
+        ]
+      },
+      {
+        "id": "w11_col_4",
+        "phrase": "a bit cramped, yet cozy",
+        "blankSentence": "My first college dorm was a bit ____, yet somehow it felt cozy.",
+        "answer": "cramped",
+        "meaning": "虽然有点局促窄小，但挺温馨舒服的",
+        "category": "places",
+        "intent": "crowd",
+        "level": "冲刺 7.0",
+        "trap": "cramped = 空间偏小施展不开（比 too small 地道多了！）",
+        "examples": [
+          { "en": "Downtown studios can feel cramped if you own too much stuff.", "zh": "东西太多的话市中心小开间会显得很挤。" },
+          { "en": "Smart storage shelves made my cramped room feel twice as spacious.", "zh": "装了收纳架后窄小的屋子看着大了一倍。" }
+        ]
+      },
+      {
+        "id": "w11_col_5",
+        "phrase": "have a little corner of my own",
+        "blankSentence": "Even in a shared flat, I need a quiet ____ of my own to read.",
+        "answer": "corner",
+        "meaning": "拥有属于自己的一方小天地",
+        "category": "stress",
+        "intent": "relax",
+        "level": "保底 6.0",
+        "trap": "全是初中词，讲独处空间和居家幸福感特别动人。",
+        "examples": [
+          { "en": "Setting up a sunlit desk gave me a cozy corner of my own.", "zh": "摆张靠窗书桌让我有了属于自己的舒适小角落。" },
+          { "en": "Having a quiet corner of your own makes studying at home much easier.", "zh": "家里有个安静小角落学习效率高多了。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["places", "spacious", ["roomy", "airy", "open-plan", "generous"], "宽敞通透的", "口语/听力", "Open-plan kitchens make small flats feel airy and bright.", "airy 通风采光好的"],
+      ["places", "small / tight", ["cramped", "compact", "snug", "modest"], "局促的、紧凑小巧的", "口语/阅读", "Compact apartments require clever folding furniture.", "compact 紧凑精致（偏中性褒义）；cramped 拥挤（偏贬）"],
+      ["places", "furniture / decor", ["furnishings", "interior", "fixtures", "layout"], "家具陈设、室内布局", "听力/阅读", "The apartment comes fully furnished with modern appliances.", "layout 户型布局（听力租房高频）"],
+      ["money", "rent / lease", ["tenancy", "deposit", "landlord", "utilities"], "租约、押金、房东", "听力", "Most landlords ask for one month's rent as a refundable deposit.", "deposit 押金（听力必背！）"],
+      ["places", "balcony", ["terrace", "patio", "courtyard", "porch"], "阳台、露台、院子", "口语/听力", "I'd love a sunlit balcony where I can grow herbs.", "courtyard 四合院/中庭小院"],
+      ["places", "tidy", ["neat", "clutter-free", "spotless", "well-kept"], "整洁干净的", "口语", "Keeping my desk clutter-free helps clear my mind.", "spotless 一尘不染"],
+      ["places", "noisy / quiet", ["soundproof", "peaceful", "secluded", "bustling"], "隔音的、安静的", "听力/口语", "Good double-glazed windows keep street noise out.", "soundproof 隔音的"],
+      ["society", "neighbor", ["flatmate", "roommate", "resident", "tenant"], "邻居、室友、租客", "听力/口语", "Friendly tenants make the whole apartment building feel welcoming.", "tenant 租户"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w11_plain_1",
+        "category": "places",
+        "intent": "like",
+        "stiffChinese": "我梦想中的公寓不用很大，但一定要有大窗户能洒满自然阳光，而且让我有属于自己的安静小角落。",
+        "traps": ["用 let in plenty of natural light + a little corner of my own"],
+        "plainChinese": "我理想的家不用太大，只要采光超好，有个自己的安静小角落就行。",
+        "skeletonNote": "My ideal apartment doesn't have to be huge, as long as it lets in...",
+        "blocks": ["My dream flat doesn't", "have to be huge,", "as long as it lets in", "plenty of natural light", "and gives me a cozy corner of my own."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I don't need a massive apartment—I just want bright windows and a quiet spot to read and relax.", "zh": "我不需要多大的房子，只要窗户明亮、有块安静读书放松的地方就好。" },
+          { "level": "地道流畅版 (7.0)", "en": "My dream flat doesn't have to be huge, as long as it lets in plenty of natural light and gives me a cozy corner of my own.", "zh": "我理想中的公寓不用太大，只要采光充足、让我有自己的一方小天地就行。" }
+        ],
+        "relatedCollocations": ["w11_col_1", "w11_col_5"]
+      },
+      {
+        "id": "w11_plain_2",
+        "category": "money",
+        "intent": "value",
+        "stiffChinese": "跟爱干净的室友合租虽然空间有点局促，但既能平摊房租水电，摆几盆绿植也就很有家的感觉了。",
+        "traps": ["用 a bit cramped + split the rent and bills + feel like home"],
+        "plainChinese": "跟靠谱室友合租虽说屋子小点，但能摊房租，布置一下也特有家的味道。",
+        "skeletonNote": "Even though sharing a flat can be..., splitting the rent saves money...",
+        "blocks": ["Even though a shared flat", "can feel a bit cramped,", "splitting the rent and bills", "saves a fortune, and green plants", "make it feel like home."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Sharing an apartment saves lots of money on rent, and adding nice lamps makes it feel warm and homey.", "zh": "合租省了好多房租，加几盏暖灯看着就特温馨像家。" },
+          { "level": "地道流畅版 (7.0)", "en": "Even though a shared flat can feel a bit cramped, splitting the rent and bills saves a fortune, and green plants make it feel like home.", "zh": "合租虽说空间局促点，但平摊房租水电省一大笔，摆点绿植照样很有家的感觉。" }
+        ],
+        "relatedCollocations": ["w11_col_4", "w11_col_3", "w11_col_2"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w11_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 你梦想中的理想之家",
+      "question": "Describe your ideal home or apartment.",
+      "questionZh": "描述你心目中理想的房子或公寓",
+      "bullets": ["不用夸大豪华，说位置便利（步行到地铁公园）", "描述采光和布局（大窗采光、阳台、专属小角落）", "怎么装饰让它有家的味道（暖灯、绿植、书架）"],
+      "starters": ["Honestly, my ideal home doesn't need to be a huge mansion...", "What matters most to me in an apartment is natural light and a cozy vibe..."],
+      "targetChunks": ["let in plenty of natural light", "make a space feel like home", "have a little corner of my own", "within walking distance"],
+      "modelPlain": "Honestly, my ideal home doesn't need to be a huge mansion. I'd love a bright, airy two-bedroom apartment within walking distance of a park and a subway stop. Most importantly, it should have big south-facing windows that let in plenty of natural light and a sunlit balcony. With warm lamps, a wooden bookshelf, and a few plants, it would immediately feel like home and give me a quiet corner of my own to unwind."
+    }
+  },
+  {
+    "week": 12,
+    "theme": "终身学习与跨界自学技能",
+    "summary": "本周聚焦自学能力与终身学习，新增 5 条学习成长语块、8 组教育/自学剑雅同替词与实战题目。",
+    "collocations": [
+      {
+        "id": "w12_col_1",
+        "phrase": "be self-taught",
+        "blankSentence": "She never went to design school—she's completely ____-taught.",
+        "answer": "self",
+        "meaning": "完全自学成才的",
+        "category": "study",
+        "intent": "change",
+        "level": "保底 6.0",
+        "trap": "超凝练的形容词！比 learn by herself without teacher 简洁十倍。",
+        "examples": [
+          { "en": "I'm mostly self-taught when it comes to video editing and photography.", "zh": "论视频剪辑和摄影，我基本都是自学的。" },
+          { "en": "Free tutorials online have empowered millions of self-taught coders.", "zh": "网上的免费教程催生了无数自学成才的程序员。" }
+        ]
+      },
+      {
+        "id": "w12_col_2",
+        "phrase": "learn by trial and error",
+        "blankSentence": "Baking bread is something you really learn by ____ and error.",
+        "answer": "trial",
+        "meaning": "在不断试错中摸索学会",
+        "category": "study",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "固定词组 by trial and error（不断尝试与纠错），阅读口语双高频！",
+        "examples": [
+          { "en": "I figured out how to adjust camera lighting mostly through trial and error.", "zh": "我是靠反复试错才摸透相机布光的。" },
+          { "en": "Trial and error is often a faster teacher than reading thick manuals.", "zh": "亲自上手试错往往比啃厚说明书学得快多了。" }
+        ]
+      },
+      {
+        "id": "w12_col_3",
+        "phrase": "hit a plateau",
+        "blankSentence": "Every language learner hits a ____ at some point before breaking through.",
+        "answer": "plateau",
+        "meaning": "遇到瓶颈期、进入平台停滞期",
+        "category": "study",
+        "intent": "busy",
+        "level": "冲刺 7.0",
+        "trap": "plateau 读 /ˈplætoʊ/，聊学英语、健身、减脂瓶颈必用高分词！",
+        "examples": [
+          { "en": "When I hit a plateau in speaking, switching to daily shadowing got me moving again.", "zh": "口语卡在瓶颈期时，换成每天影子跟读一下就突破了。" },
+          { "en": "Hitting a plateau doesn't mean you failed—it means you need a new method.", "zh": "遇到平台期不代表失败，只是提醒你该换方法了。" }
+        ]
+      },
+      {
+        "id": "w12_col_4",
+        "phrase": "put theory into practice",
+        "blankSentence": "Reading grammar rules isn't enough—you have to put ____ into practice out loud.",
+        "answer": "theory",
+        "meaning": "把理论落地到实战里",
+        "category": "study",
+        "intent": "helpful",
+        "level": "保底 6.0",
+        "trap": "教育类 Part 3 谈「理论课 vs 实践课」的黄金核心搭配！",
+        "examples": [
+          { "en": "Internships give college students a chance to put classroom theory into practice.", "zh": "实习让大学生有机会把课堂理论用到实战里。" },
+          { "en": "Mock interviews are the fastest way to put speaking tips into practice.", "zh": "模拟对答是把口语技巧落地实战最快的方法。" }
+        ]
+      },
+      {
+        "id": "w12_col_5",
+        "phrase": "keep my mind sharp",
+        "blankSentence": "Learning a few new expressions every day keeps my ____ sharp.",
+        "answer": "mind",
+        "meaning": "让大脑保持敏锐不生锈（谈老人/成年人继续学习神句）",
+        "category": "mind",
+        "intent": "helpful",
+        "level": "保底 6.0",
+        "trap": "keep my mind / brain sharp，简单好念又地道。",
+        "examples": [
+          { "en": "My grandma plays chess and learns English words to keep her mind sharp.", "zh": "我奶奶下棋还背英语单词，就为了让脑子保持灵活。" },
+          { "en": "Picking up a musical instrument is a fun way to keep your mind sharp.", "zh": "学门乐器是让大脑保持敏锐的有趣方式。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["mind", "lifelong learning", ["continuous education", "self-improvement", "upskilling", "personal growth"], "终身学习", "写作/阅读", "Continuous self-improvement is essential in a fast-paced economy.", "self-improvement 自我提升"],
+      ["method", "hands-on", ["practical", "interactive", "applied", "experiential"], "动手实操的", "阅读/听力", "Students retain far more through hands-on lab workshops.", "hands-on experience 实操经验"],
+      ["study", "curriculum", ["syllabus", "coursework", "program", "module"], "课程大纲、课业", "听力/阅读", "Universities are adding data literacy to the core curriculum.", "syllabus 教学大纲（听力选课场景高频）"],
+      ["mind", "curiosity", ["inquisitiveness", "wonder", "thirst for knowledge", "interest"], "求知欲、好奇心", "阅读/写作", "Good teachers spark a lifelong thirst for knowledge.", "thirst for 渴望"],
+      ["study", "breakthrough", ["turning point", "leap", "milestone", "epiphany"], "顿悟、突破", "口语/阅读", "Stopping mental translation was my biggest speaking breakthrough.", "epiphany 豁然开朗的顿悟"],
+      ["method", "tutorial", ["workshop", "seminar", "walkthrough", "crash course"], "教程、速成课", "听力/口语", "I took a weekend crash course on basic Excel formulas.", "crash course 短期速成课"],
+      ["mind", "retention", ["recall", "comprehension", "mastery", "fluency"], "记忆留存率", "阅读", "Active quizzing dramatically improves long-term retention.", "active recall 主动回忆"],
+      ["study", "mentor", ["coach", "advisor", "instructor", "role model"], "导师、教练", "听力/口语", "Having a supportive coach keeps learners from giving up.", "advisor 学术顾问"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w12_plain_1",
+        "category": "study",
+        "intent": "change",
+        "stiffChinese": "学新技能难免会遇到瓶颈期，但只要在不断试错中把理论用到实战里，迟早都能突破。",
+        "traps": ["用 hit a plateau + by trial and error + put theory into practice"],
+        "plainChinese": "学东西总会卡瓶颈，边试错边实战练，迟早能冲过去。",
+        "skeletonNote": "It's normal to hit a plateau, yet putting theory into practice through trial and error...",
+        "blocks": ["It's totally normal", "to hit a plateau,", "yet putting theory into practice", "by trial and error", "always pays off eventually."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Everyone gets stuck while learning sometimes, but practicing for real and learning from mistakes helps you improve.", "zh": "学东西谁都有卡住的时候，真去实操并从错误里学就能进步。" },
+          { "level": "地道流畅版 (7.0)", "en": "It's totally normal to hit a plateau, yet putting theory into practice by trial and error always pays off eventually.", "zh": "遇到瓶颈期太正常了，但在试错中把理论落地实战，迟早都会见到回报。" }
+        ],
+        "relatedCollocations": ["w12_col_3", "w12_col_4", "w12_col_2"]
+      },
+      {
+        "id": "w12_plain_2",
+        "category": "study",
+        "intent": "helpful",
+        "stiffChinese": "成年之后继续自学一些感兴趣的新技能，不仅对工作有用，还能让大脑始终保持敏锐。",
+        "traps": ["用 not only..., but also... + keep my mind sharp"],
+        "plainChinese": "长大了继续自学新本事不仅工作用得上，还让脑子一直灵活不生锈。",
+        "skeletonNote": "Learning new skills as an adult not only helps..., but also keeps your mind sharp。",
+        "blocks": ["Teaching yourself new skills", "as an adult", "not only helps your career,", "but also keeps your mind", "sharp and curious."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Continuing to learn as an adult is great for your job and keeps your brain active.", "zh": "成年后继续学习既帮职场又让大脑保持活跃。" },
+          { "level": "地道流畅版 (7.0)", "en": "Teaching yourself new skills as an adult not only helps your career, but also keeps your mind sharp and curious.", "zh": "成年后继续自学新本事不仅助力事业，还能让头脑始终敏锐好奇。" }
+        ],
+        "relatedCollocations": ["w12_col_1", "w12_col_5"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w12_spk_1",
+      "part": "Part 3",
+      "topic": "本周特辑 · 终身学习与自学",
+      "question": "Why is it important for adults to keep learning new things after leaving school?",
+      "questionZh": "为什么成年人离开学校后继续学习新事物依然很重要？",
+      "bullets": ["职场角度（科技变化快，要抗淘汰）", "个人角度（保持大脑敏锐好奇、防无聊）", "举例（看网课自学新软件/语言）"],
+      "starters": ["As far as I'm concerned, graduation is just the start of real learning...", "There are two big reasons: staying ahead at work and keeping your mind sharp..."],
+      "targetChunks": ["be self-taught", "put theory into practice", "keep my mind sharp", "stay ahead of the curve"],
+      "modelPlain": "As far as I'm concerned, leaving school shouldn't mean stopping learning. First, industries evolve so fast that picking up new skills is the only way to stay ahead of the curve. Beyond work, teaching yourself something new—whether it's cooking, coding, or a language—keeps your mind sharp and adds real joy to daily life."
+    }
+  },
+  {
+    "week": 13,
+    "theme": "社交边界与高质量友情",
+    "summary": "本周深挖人际交往与高质量友情，新增 5 条社交心理语块、8 组性格/关系同替词群与实战练题。",
+    "collocations": [
+      {
+        "id": "w13_col_1",
+        "phrase": "value quality over quantity",
+        "blankSentence": "When it comes to friendships, I definitely value ____ over quantity.",
+        "answer": "quality",
+        "meaning": "重质不重量（宁要两三个真朋友，不要一百个泛泛之交）",
+        "category": "people",
+        "intent": "social",
+        "level": "保底 6.0",
+        "trap": "聊朋友数量、购物、学习都百搭的 7 分黄金短语！",
+        "examples": [
+          { "en": "I value quality over quantity—two close friends beat fifty casual acquaintances.", "zh": "我交友重质不重量，俩铁哥们胜过五十个点头之交。" },
+          { "en": "With books and clothes alike, I've learned to value quality over quantity.", "zh": "不管是书还是衣服，我都学会了少而精。" }
+        ]
+      },
+      {
+        "id": "w13_col_2",
+        "phrase": "have a heart-to-heart talk",
+        "blankSentence": "Whenever I'm confused about big decisions, I have a ____-to-heart with my best friend.",
+        "answer": "heart",
+        "meaning": "促膝长谈、掏心窝子聊聊",
+        "category": "people",
+        "intent": "social",
+        "level": "冲刺 7.0",
+        "trap": "可直接作名词 have a heart-to-heart，比 deep conversation 温暖百倍。",
+        "examples": [
+          { "en": "Having a late-night heart-to-heart over hot tea cleared up our misunderstanding.", "zh": "深夜喝着热茶掏心窝子聊了一场，误会全解开了。" },
+          { "en": "Real friends are the ones you can have an honest heart-to-heart with.", "zh": "真朋友就是能跟他们坦诚交心的那批人。" }
+        ]
+      },
+      {
+        "id": "w13_col_3",
+        "phrase": "set healthy boundaries",
+        "blankSentence": "Learning to say no politely helped me ____ healthy boundaries at work.",
+        "answer": "set",
+        "meaning": "立好健康边界感、学会礼貌拒绝",
+        "category": "people",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "现代职场/友情/家庭高频地道概念，动词固定配 set。",
+        "examples": [
+          { "en": "Setting healthy boundaries keeps friendships respectful and stress-free.", "zh": "有分寸的边界感能让友情更长久舒服。" },
+          { "en": "I used to be a people-pleaser until I learned to set boundaries.", "zh": "以前我总爱讨好别人，后来才学会立好边界。" }
+        ]
+      },
+      {
+        "id": "w13_col_4",
+        "phrase": "make small talk",
+        "blankSentence": "Honestly, I'm a bit awkward at making ____ talk with strangers at parties.",
+        "answer": "small",
+        "meaning": "寒暄闲聊、找客套话聊",
+        "category": "people",
+        "intent": "dislike",
+        "level": "保底 6.0",
+        "trap": "固定动词配 make：make small talk（社恐话题必用！）。",
+        "examples": [
+          { "en": "Talking about the weather is the easiest way to make small talk in the UK.", "zh": "在英国聊天气是最轻松的寒暄方式。" },
+          { "en": "I prefer deep one-on-one chats over making small talk in loud rooms.", "zh": "比起在吵闹聚会里硬寒暄，我更爱一对一深聊。" }
+        ]
+      },
+      {
+        "id": "w13_col_5",
+        "phrase": "drift apart over time",
+        "blankSentence": "Even close classmates sometimes ____ apart once they move to different cities.",
+        "answer": "drift",
+        "meaning": "随着时间推移慢慢疏远渐行渐远",
+        "category": "people",
+        "intent": "past",
+        "level": "冲刺 7.0",
+        "trap": "温柔又精准地表达「自然疏远」，不带吵架的负面色彩。",
+        "examples": [
+          { "en": "We didn't have a fight—we just got busy and gradually drifted apart.", "zh": "我们没吵架，只是各自忙着忙着就渐渐疏远了。" },
+          { "en": "Making time for quick calls stops old friends from drifting apart.", "zh": "抽空打个小电话能让老朋友不至于慢慢走散。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["people", "acquaintance", ["casual contact", "peer", "colleague", "associate"], "点头之交、同龄人", "阅读/口语", "Social networks mix close friends with hundreds of casual acquaintances.", "peer 同龄人（peer pressure 同辈压力高频！）"],
+      ["people", "bond", ["rapport", "connection", "chemistry", "trust"], "羁绊、默契感", "口语/阅读", "Good teachers build strong rapport with shy students.", "rapport 融洽默契关系（结尾 t 不发音！）"],
+      ["people", "supportive", ["encouraging", "considerate", "understanding", "dependable"], "体贴的、支持人的", "口语/阅读", "Considerate roommates keep music low after midnight.", "considerate 替别人着想的"],
+      ["people", "conflict / argue", ["fall out", "clash", "butt heads", "have a disagreement"], "闹翻、起争执", "口语/阅读", "Best friends occasionally disagree yet quickly make up.", "fall out with sb 与某人闹矛盾；make up 和好"],
+      ["people", "frank / honest", ["down-to-earth", "genuine", "sincere", "outspoken"], "接地气的、真诚的", "口语", "Despite her success, she stays super down-to-earth.", "down-to-earth 接地气不装腔作势"],
+      ["mind", "trust", ["faith", "confidence", "reliability", "loyalty"], "信任、可靠度", "阅读/口语", "Trust takes years to build and seconds to break.", "reliability 可靠性"],
+      ["people", "reunite", ["reconnect", "get back in touch", "meet up", "catch up"], "重逢、重新联系上", "口语/听力", "We reconnected at a wedding after five years apart.", "reconnect 重新接上头"],
+      ["people", "generous", ["warm-hearted", "thoughtful", "selfless", "big-hearted"], "大方体贴的", "口语", "That was such a thoughtful birthday note.", "thoughtful 心细周到的"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w13_plain_1",
+        "category": "people",
+        "intent": "social",
+        "stiffChinese": "交朋友我向来重质不重量：与其在吵闹聚会里硬着头皮寒暄，我更爱跟铁哥们促膝长谈。",
+        "traps": ["用 value quality over quantity + make small talk + have a heart-to-heart"],
+        "plainChinese": "交朋友我宁缺毋滥，比起硬寒暄，我更爱找真朋友掏心窝子聊天。",
+        "skeletonNote": "I value quality over quantity—I'd much rather... than make small talk。",
+        "blocks": ["I value quality over quantity—", "I'd much rather have", "a heart-to-heart with one close friend", "than make small talk", "at a noisy party."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I prefer having a few close friends I can talk deeply with rather than lots of party friends.", "zh": "我更喜欢有几个能深聊的知心朋友，而不是一堆聚会酒肉朋友。" },
+          { "level": "地道流畅版 (7.0)", "en": "I value quality over quantity—I'd much rather have a heart-to-heart with one close friend than make small talk at a noisy party.", "zh": "交友我重质不重量，宁愿跟一个铁哥们促膝长谈，也不想在吵闹派对上硬寒暄。" }
+        ],
+        "relatedCollocations": ["w13_col_1", "w13_col_2", "w13_col_4"]
+      },
+      {
+        "id": "w13_plain_2",
+        "category": "people",
+        "intent": "past",
+        "stiffChinese": "大学毕业搬到不同城市后，老同学很容易慢慢疏远，所以抽空打个电话维系感情挺重要的。",
+        "traps": ["用 drift apart over time + keep in touch"],
+        "plainChinese": "各奔东西后老朋友很容易渐行渐远，所以抽空聊两句很重要。",
+        "skeletonNote": "It's easy to drift apart..., so making time to catch up really matters。",
+        "blocks": ["It's easy for old friends", "to drift apart over time", "after moving cities,", "so making time to catch up", "really matters."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Friends often grow distant after moving away, so calling each other once in a while is really important.", "zh": "搬到外地后朋友容易变疏远，所以隔三差五打个电话挺重要的。" },
+          { "level": "地道流畅版 (7.0)", "en": "It's easy for old friends to drift apart over time after moving cities, so making time to catch up really matters.", "zh": "各奔东西后老朋友很容易慢慢走散，所以专门抽空叙叙旧特别重要。" }
+        ],
+        "relatedCollocations": ["w13_col_5"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w13_spk_1",
+      "part": "Part 3",
+      "topic": "本周特辑 · 真朋友与社交圈",
+      "question": "Is it better to have a large circle of friends or just a few close ones?",
+      "questionZh": "拥有很大的朋友圈更好，还是只有几个知心好友更好？",
+      "bullets": ["亮立场（重质不重量）", "说少而精的好处（能掏心窝子深聊、靠得住）", "顺嘴补一句泛泛之交也对开拓人脉有点用"],
+      "starters": ["Personally, I definitely value quality over quantity when it comes to friends...", "Having lots of acquaintances is nice, yet when things get tough..."],
+      "targetChunks": ["value quality over quantity", "have a heart-to-heart talk", "make small talk", "can always count on"],
+      "modelPlain": "Personally, I definitely value quality over quantity when it comes to friendships. Sure, having a wide circle of acquaintances is fun for group activities, yet making small talk can get exhausting. When life gets stressful, what really matters is having two or three close friends you can have a real heart-to-heart with and always count on."
+    }
+  },
+  {
+    "week": 14,
+    "theme": "网购、直播带货与理性消费",
+    "summary": "本周直击网购与直播消费热点，新增 5 条网购语块、8 组电商/广告剑雅同替词群与真题练口语。",
+    "collocations": [
+      {
+        "id": "w14_col_1",
+        "phrase": "read customer reviews first",
+        "blankSentence": "I never buy anything online without ____ customer reviews first.",
+        "answer": "reading",
+        "meaning": "下单前先翻买家评价/避雷帖",
+        "category": "money",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "without 后面接动词一定要加 -ing！",
+        "examples": [
+          { "en": "Checking real photo reviews saves me from buying poor-quality clothes.", "zh": "看买家实拍评价帮我避开了好多劣质衣服的坑。" },
+          { "en": "I always read negative reviews first to spot any hidden flaws.", "zh": "我向来先翻差评，看看有没有啥隐藏硬伤。" }
+        ]
+      },
+      {
+        "id": "w14_col_2",
+        "phrase": "get swept up in the hype",
+        "blankSentence": "Livestream countdowns make viewers easily get ____ up in the hype.",
+        "answer": "swept",
+        "meaning": "被热度和倒计时冲昏头脑跟风抢购",
+        "category": "money",
+        "intent": "dislike",
+        "level": "冲刺 7.0",
+        "trap": "sweep 的过去分词是 swept，形容直播间跟风剁手绝妙！",
+        "examples": [
+          { "en": "During big shopping festivals, it's way too easy to get swept up in the hype.", "zh": "大促购物节那会儿太容易被气氛带节奏乱下单了。" },
+          { "en": "Take a deep breath so you don't get swept up by limited-time banners.", "zh": "深呼吸冷静一下，别被限时抢购横幅冲昏头。" }
+        ]
+      },
+      {
+        "id": "w14_col_3",
+        "phrase": "hassle-free returns",
+        "blankSentence": "I stick to platforms that offer quick, ____-free returns.",
+        "answer": "hassle",
+        "meaning": "无忧退换货、退货不折腾",
+        "category": "money",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "hassle-free 复合形容词百搭：hassle-free shopping / booking / returns！",
+        "examples": [
+          { "en": "Hassle-free doorstep returns removed my biggest worry about buying shoes online.", "zh": "上门无忧退货打消了我网上买鞋最大的顾虑。" },
+          { "en": "Good customer service makes the whole refund process hassle-free.", "zh": "靠谱客服让整个退款流程一点都不折腾。" }
+        ]
+      },
+      {
+        "id": "w14_col_4",
+        "phrase": "fall for clever marketing",
+        "blankSentence": "Even smart shoppers occasionally ____ for clever packaging and marketing.",
+        "answer": "fall",
+        "meaning": "中了精明营销的招、被种草套路了",
+        "category": "money",
+        "intent": "dislike",
+        "level": "保底 6.0",
+        "trap": "fall for = 上……的当/被迷住，口语极自然！",
+        "examples": [
+          { "en": "I definitely fell for the cute packaging before realizing the snack was tiny.", "zh": "我绝对是冲着可爱包装入坑的，到手才发现零食少得可怜。" },
+          { "en": "Teenagers can easily fall for exaggerated influencer ads.", "zh": "青少年很容易轻信博主夸大其词的带货广告。" }
+        ]
+      },
+      {
+        "id": "w14_col_5",
+        "phrase": "stick to my budget",
+        "blankSentence": "Tracking my spending in an app helps me ____ to my monthly budget.",
+        "answer": "stick",
+        "meaning": "守住预算不超支",
+        "category": "money",
+        "intent": "value",
+        "level": "保底 6.0",
+        "trap": "前面学过 stick to a routine，顺手记住 stick to my budget！",
+        "examples": [
+          { "en": "Using cash for snacks makes it easier to stick to my weekly budget.", "zh": "买零食只用固定零花钱更容易不超预算。" },
+          { "en": "Sticking to a budget lets me save up for trips without stress.", "zh": "守住预算就能毫无压力攒钱去旅游。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["society", "advertisement", ["commercial", "campaign", "promotion", "sponsorship"], "广告、营销活动", "阅读/听力", "Clever ad campaigns rely on humor rather than hard selling.", "campaign 整套营销/公益活动"],
+      ["money", "refund", ["reimbursement", "exchange", "store credit", "money-back guarantee"], "退款、报销", "听力", "The store offers a full refund within fourteen days.", "reimbursement 差旅/医疗报销"],
+      ["society", "persuasive", ["compelling", "enticing", "tempting", "alluring"], "诱人的、有说服力的", "阅读/口语", "Buy-one-get-one offers look tempting even when you only need one.", "enticing / tempting 让人心痒痒的"],
+      ["money", "overspend", ["splurge", "blow money on", "go over budget", "extravagant"], "超支、大手大脚挥霍", "口语/阅读", "I rarely splurge unless it's a birthday gift for my parents.", "splurge 痛快阔绰买一把"],
+      ["society", "delivery", ["shipping", "dispatch", "courier", "logistics"], "快递、配送物流", "听力/阅读", "Next-day courier delivery has transformed grocery habits.", "courier 快递员/速递服务"],
+      ["opinion", "misleading", ["deceptive", "exaggerated", "far-fetched", "gimmicky"], "误导人的、噱头十足的", "阅读/写作", "Regulators fined brands for using misleading before-and-after photos.", "gimmicky 纯靠噱头吸睛的"],
+      ["money", "warranty", ["guarantee", "coverage", "after-sales service", "protection"], "保修期、售后保障", "听力", "Always check whether the laptop includes an international warranty.", "warranty 电子产品保修（听力售后必考！）"],
+      ["society", "brand loyalty", ["reputation", "word of mouth", "credibility", "trustworthiness"], "口碑、品牌信誉", "阅读/口语", "Small restaurants grow fastest through honest word of mouth.", "word of mouth 熟人口碑相传"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w14_plain_1",
+        "category": "money",
+        "intent": "habit",
+        "stiffChinese": "网购之前我一定会先翻看买家实拍差评，免得中了精明营销的招买回劣质货。",
+        "traps": ["用 read customer reviews first + fall for clever marketing"],
+        "plainChinese": "网购前我必先看评价，免得被营销套路买亏了。",
+        "skeletonNote": "I never buy online without reading reviews first, so I don't fall for...",
+        "blocks": ["I never order anything online", "without reading customer reviews first,", "so I don't fall for", "clever marketing", "and waste my money."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "I always check buyer reviews before ordering online so I don't get tricked by fancy ads.", "zh": "网购前我总先看买家评价，免得被漂亮广告忽悠了。" },
+          { "level": "地道流畅版 (7.0)", "en": "I never order anything online without reading customer reviews first, so I don't fall for clever marketing and waste my money.", "zh": "网购前不翻买家评价我绝不下单一单，免得中了营销套路白花钱。" }
+        ],
+        "relatedCollocations": ["w14_col_1", "w14_col_4"]
+      },
+      {
+        "id": "w14_plain_2",
+        "category": "money",
+        "intent": "value",
+        "stiffChinese": "大促直播间里很容易被倒计时带节奏乱买东西，但记账能帮我稳稳守住每月的预算。",
+        "traps": ["用 get swept up in the hype + stick to my budget"],
+        "plainChinese": "直播间大促太容易上头抢单，记账能帮我守住预算不超支。",
+        "skeletonNote": "It's easy to get swept up in the hype..., yet tracking my spending helps me...",
+        "blocks": ["It's super easy to get", "swept up in the hype", "during big online sales,", "yet tracking my expenses", "helps me stick to my budget."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Big online sales make people buy too fast, but writing down what I spend keeps me on budget.", "zh": "网购大促让人买太快，记下每笔开销能让我不超预算。" },
+          { "level": "地道流畅版 (7.0)", "en": "It's super easy to get swept up in the hype during big online sales, yet tracking my expenses helps me stick to my budget.", "zh": "网购大促时太容易被热度冲昏头，但记账能帮我稳稳守住预算。" }
+        ],
+        "relatedCollocations": ["w14_col_2", "w14_col_5"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w14_spk_1",
+      "part": "Part 3",
+      "topic": "本周特辑 · 广告、种草与理性购物",
+      "question": "Do you think social media influencers have too much influence on what young people buy?",
+      "questionZh": "你觉得网红博主对年轻人买什么东西的影响力太大了吗？",
+      "bullets": ["先同意一部分（确实容易让人跟风冲动）", "说原因（限时折扣、氛围渲染、包装好看）", "给理性对策（先看真实评价、守住预算）"],
+      "starters": ["Honestly, yeah, to some extent—it's super easy to get swept up in the hype...", "I think influencer marketing works so well because it feels like advice from a friend..."],
+      "targetChunks": ["get swept up in the hype", "fall for clever marketing", "read customer reviews first", "stick to my budget"],
+      "modelPlain": "Honestly, yeah, to some extent. Watching someone rave about a product with a countdown timer makes it super easy to get swept up in the hype and fall for clever marketing. That said, young shoppers are getting smarter—most of my friends now read customer reviews first and wait a day or two before buying so they can stick to their budget."
+    }
+  },
+  {
+    "week": 15,
+    "theme": "城市绿化、气候与低碳出行",
+    "summary": "本周聚焦绿色城市与环保出行（阅读+写作+口语三科常青主题），新增 5 条环保语块与 8 组同替词群。",
+    "collocations": [
+      {
+        "id": "w15_col_1",
+        "phrase": "shrink my carbon footprint",
+        "blankSentence": "Taking the metro instead of taxis is an easy way to ____ my carbon footprint.",
+        "answer": "shrink",
+        "meaning": "减少个人碳足迹（环保话题 7 分王牌短语）",
+        "category": "places",
+        "intent": "helpful",
+        "level": "冲刺 7.0",
+        "trap": "动词可用 shrink / reduce / cut my carbon footprint。",
+        "examples": [
+          { "en": "Choosing trains over short flights really shrinks your carbon footprint.", "zh": "短途选高铁不坐飞机能大大减少碳足迹。" },
+          { "en": "Even small swaps like reusable bottles help shrink our footprint.", "zh": "哪怕自带水杯这种小习惯也能帮忙减碳。" }
+        ]
+      },
+      {
+        "id": "w15_col_2",
+        "phrase": "green spaces / pocket parks",
+        "blankSentence": "Adding tiny ____ parks between office blocks makes the city feel way more livable.",
+        "answer": "pocket",
+        "meaning": "城市绿地 / 街角口袋公园",
+        "category": "places",
+        "intent": "crowd",
+        "level": "保底 6.0",
+        "trap": "pocket park（街角小口袋公园）考官一听就觉得超有生活观察力！",
+        "examples": [
+          { "en": "Green spaces give concrete cities a place to breathe.", "zh": "城市绿地让钢筋水泥丛林有了喘口气的地方。" },
+          { "en": "There's a lovely pocket park right outside my subway exit.", "zh": "我地铁口一出来就有个超可爱的口袋公园。" }
+        ]
+      },
+      {
+        "id": "w15_col_3",
+        "phrase": "go green",
+        "blankSentence": "More local cafés are going ____ by offering discounts for reusable mugs.",
+        "answer": "green",
+        "meaning": "走环保路线、践行绿色低碳",
+        "category": "places",
+        "intent": "change",
+        "level": "保底 6.0",
+        "trap": "最简洁好用的大白话环保表达：go green！",
+        "examples": [
+          { "en": "Incentives make it easier for small businesses to go green.", "zh": "补贴激励让小商家更容易践行环保转型。" },
+          { "en": "Going green doesn't have to cost a fortune—it often saves money.", "zh": "践行环保不一定花大钱，往往还更省钱。" }
+        ]
+      },
+      {
+        "id": "w15_col_4",
+        "phrase": "cut down on single-use plastic",
+        "blankSentence": "Carrying a foldable tote bag helps me ____ down on single-use plastic.",
+        "answer": "cut",
+        "meaning": "减少一次性塑料使用",
+        "category": "places",
+        "intent": "habit",
+        "level": "保底 6.0",
+        "trap": "single-use plastic = 一次性塑料，四科必背高频词组！",
+        "examples": [
+          { "en": "Bringing my own coffee cup cuts down on single-use waste every morning.", "zh": "每天自带咖啡杯能少产生好多一次性垃圾。" },
+          { "en": "Supermarkets charging for bags dramatically cut down on plastic use.", "zh": "超市塑料袋收费后塑料消耗量直线下降。" }
+        ]
+      },
+      {
+        "id": "w15_col_5",
+        "phrase": "make a city more livable",
+        "blankSentence": "Safe bike lanes and tree-lined sidewalks make a city way more ____.",
+        "answer": "livable",
+        "meaning": "让城市变得更宜居（城市规划 Part 3 绝杀词）",
+        "category": "places",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "英式常拼 liveable，美式 livable，都对！",
+        "examples": [
+          { "en": "Clean air and reliable public transit are what make a city truly livable.", "zh": "清新空气和靠谱公交才是让城市真正宜居的关键。" },
+          { "en": "Planting shade trees along streets makes hot summers far more livable.", "zh": "路边多种遮阳大树让大热天好熬多了。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["nature", "emissions", ["exhaust", "fumes", "carbon output", "greenhouse gases"], "尾气、碳排放", "阅读/写作", "Electric buses dramatically cut roadside exhaust fumes.", "fumes 刺鼻废气"],
+      ["places", "livable", ["habitable", "pleasant", "resident-friendly", "welcoming"], "宜居的", "阅读/写作", "Quiet residential streets make a town far more habitable.", "habitable 适宜居住的（太空/地球阅读常考）"],
+      ["nature", "climate change", ["global warming", "extreme weather", "rising temperatures", "warming trend"], "气候变化", "阅读/写作", "Heatwaves are one visible sign of a long-term warming trend.", "heatwave 热浪"],
+      ["society", "bike-friendly", ["walkable", "accessible", "well-connected", "commuter-friendly"], "骑行友好、交通四通八达", "口语/阅读", "Dedicated cycling lanes make the district super bike-friendly.", "dedicated 专用的（车道/资金）"],
+      ["nature", "conserve energy", ["save power", "cut consumption", "use sparingly", "optimize usage"], "节能省电", "阅读/写作", "Smart thermostats cut winter heating consumption effortlessly.", "sparingly 节俭省着点用"],
+      ["places", "urban sprawl", ["overdevelopment", "concrete jungle", "crowding", "expansion"], "城市无序扩张", "阅读/写作", "Green belts help curb unchecked urban sprawl.", "concrete jungle 钢筋水泥森林"],
+      ["nature", "biodiversity", ["ecological variety", "wildlife richness", "ecosystem balance", "native species"], "生物多样性", "阅读", "Wildflower strips along roads boost local bee biodiversity.", "biodiversity 剑雅环保阅读最高频词之一"],
+      ["cause", "long-term", ["lasting", "sustained", "far-reaching", "generational"], "长期深远的", "写作/阅读", "Planting urban forests brings far-reaching cooling benefits.", "far-reaching 影响深远的"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w15_plain_1",
+        "category": "places",
+        "intent": "change",
+        "stiffChinese": "多修安全的自行车道和街角口袋公园，不仅能让居民减少碳足迹，还会让整座城市宜居得多。",
+        "traps": ["用 not only..., but also... + shrink carbon footprint + more livable"],
+        "plainChinese": "多修骑行道和小公园既帮大家低碳出行，又让城市住着舒服多了。",
+        "skeletonNote": "Building bike lanes and pocket parks 作主语，后接 not only helps..., but also makes...",
+        "blocks": ["Building safe bike lanes", "and pocket parks", "not only helps residents", "shrink their carbon footprint,", "but also makes the city far more livable."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Adding bike paths and small parks cuts pollution and makes cities much nicer places to live.", "zh": "多建骑行道和小公园能减少污染，也让城市住起来舒服得多。" },
+          { "level": "地道流畅版 (7.0)", "en": "Building safe bike lanes and pocket parks not only helps residents shrink their carbon footprint, but also makes the city far more livable.", "zh": "建设安全骑行道和口袋公园不仅帮居民减少碳足迹，更让整座城市宜居得多。" }
+        ],
+        "relatedCollocations": ["w15_col_2", "w15_col_1", "w15_col_5"]
+      },
+      {
+        "id": "w15_plain_2",
+        "category": "places",
+        "intent": "habit",
+        "stiffChinese": "出门随身带个折叠环保袋和保温杯其实一点也不费钱，就能帮我每天少用好多一次性塑料。",
+        "traps": ["用 cut down on single-use plastic + go green"],
+        "plainChinese": "带个环保袋和水杯不花啥钱，就能每天少用一堆一次性塑料。",
+        "skeletonNote": "Going green doesn't cost much—carrying a tote bag helps me cut down on...",
+        "blocks": ["Going green doesn't", "have to be hard—", "carrying a reusable bag", "helps me cut down on", "single-use plastic every day."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Being eco-friendly is simple—bringing my own bag cuts down on plastic waste every day.", "zh": "环保其实很简单，出门自带包就能每天少用塑料袋。" },
+          { "level": "地道流畅版 (7.0)", "en": "Going green doesn't have to be hard—carrying a reusable bag helps me cut down on single-use plastic every day.", "zh": "践行环保没那么难，随身带环保袋每天就能少用好多一次性塑料。" }
+        ],
+        "relatedCollocations": ["w15_col_3", "w15_col_4"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w15_spk_1",
+      "part": "Part 3",
+      "topic": "本周特辑 · 宜居城市与低碳出行",
+      "question": "How can cities encourage more people to use public transport or bikes instead of cars?",
+      "questionZh": "城市可以如何鼓励更多人坐公共交通或骑车，而不是开车？",
+      "bullets": ["核心原则：让绿色出行比开车更省事省钱", "举 2 个具体措施（专用骑行道、地铁班次密、价格实惠）", "收尾提宜居城市和减碳"],
+      "starters": ["As far as I'm concerned, convenience and price come first...", "People will happily go green if public transit saves them time and hassle..."],
+      "targetChunks": ["go green", "shrink my carbon footprint", "make a city more livable", "save me a lot of time and hassle"],
+      "modelPlain": "As far as I'm concerned, people will happily go green if public transport saves them time and hassle. First, cities should keep subway fares super affordable and run frequent trains during rush hour. Building safe, shaded bike lanes and pocket parks also encourages short rides—which shrinks the city's carbon footprint and makes neighborhoods way more livable."
+    }
+  },
+  {
+    "week": 16,
+    "theme": "备考心态、抗压与自信成长",
+    "summary": "第 16 周收官大师包：专为冲刺备考、调节紧张与考场稳态打造，新增 5 条心态语块与 8 组心理韧性同替词！",
+    "collocations": [
+      {
+        "id": "w16_col_1",
+        "phrase": "keep my cool under pressure",
+        "blankSentence": "Practicing with a timer taught me how to ____ my cool under pressure.",
+        "answer": "keep",
+        "meaning": "高压之下沉住气、保持淡定不慌",
+        "category": "stress",
+        "intent": "relax",
+        "level": "冲刺 7.0",
+        "trap": "反义是 lose my cool（心态炸了/急躁），特别地道！",
+        "examples": [
+          { "en": "Taking a slow breath before answering helps me keep my cool under pressure.", "zh": "开口前慢吸一口气能帮我在高压下稳住心态。" },
+          { "en": "Great athletes stay focused and keep their cool in the final minute.", "zh": "优秀运动员总能在最后一分钟保持冷静。" }
+        ]
+      },
+      {
+        "id": "w16_col_2",
+        "phrase": "build up my confidence",
+        "blankSentence": "Seeing my daily streak grow really helped ____ up my confidence.",
+        "answer": "build",
+        "meaning": "一点点攒起自信心",
+        "category": "study",
+        "intent": "change",
+        "level": "保底 6.0",
+        "trap": "也可以说 boost my confidence（提升自信）。",
+        "examples": [
+          { "en": "Recording short voice notes every morning built up my speaking confidence.", "zh": "每天早上录短语音条帮我一点点攒起了开口自信。" },
+          { "en": "Small daily wins build far more confidence than waiting for perfection.", "zh": "每天的小胜利比干等完美更能攒出自信。" }
+        ]
+      },
+      {
+        "id": "w16_col_3",
+        "phrase": "progress over perfection",
+        "blankSentence": "When learning to speak fluently, remember it's about ____ over perfection.",
+        "answer": "progress",
+        "meaning": "重在每天进步，而不是死磕完美不开口",
+        "category": "study",
+        "intent": "opinion",
+        "level": "保底 6.0",
+        "trap": "专治不敢开口的完美主义解药金句！",
+        "examples": [
+          { "en": "Focusing on progress over perfection stopped me from freezing mid-sentence.", "zh": "想通进步比完美更重要后，我说话再也不卡死僵住了。" },
+          { "en": "Language learning works best when you celebrate steady progress over perfection.", "zh": "学语言最怕求完美，多庆祝稳步进步才走得远。" }
+        ]
+      },
+      {
+        "id": "w16_col_4",
+        "phrase": "bounce back from setbacks",
+        "blankSentence": "A low mock score stung at first, yet it taught me to ____ back stronger.",
+        "answer": "bounce",
+        "meaning": "从挫折里迅速满血弹回来",
+        "category": "study",
+        "intent": "change",
+        "level": "冲刺 7.0",
+        "trap": "bounce back = 像皮球一样反弹恢复，比 recover from failure 有生命力十倍！",
+        "examples": [
+          { "en": "Resilient learners bounce back quickly from mistakes instead of quitting.", "zh": "有韧性的学习者犯了错能迅速调整反弹，而不是直接放弃。" },
+          { "en": "Having supportive friends makes it easier to bounce back after a rough week.", "zh": "有靠谱朋友撑着，难熬的一周过后更容易满血复活。" }
+        ]
+      },
+      {
+        "id": "w16_col_5",
+        "phrase": "take things one step at a time",
+        "blankSentence": "Whenever a big exam looms ahead, I remind myself to take things one ____ at a time.",
+        "answer": "step",
+        "meaning": "一步一个脚印、稳扎稳打不焦虑",
+        "category": "stress",
+        "intent": "relax",
+        "level": "保底 6.0",
+        "trap": "全是最基础的词，说出来却超级从容大气！",
+        "examples": [
+          { "en": "Taking exam prep one step at a time keeps burnout away.", "zh": "一步一个脚印备考能让自己彻底远离倦怠。" },
+          { "en": "Don't panic about the whole syllabus—just take it one day at a time.", "zh": "别被一整本考纲吓到，一天啃一点就行。" }
+        ]
+      }
+    ],
+    "synonyms": [
+      ["mind", "resilient", ["tough", "adaptable", "strong-minded", "determined"], "有韧性的、抗压的", "阅读/口语", "Resilient students treat mistakes as helpful clues.", "resilience 心理韧性（高频心理学词）"],
+      ["mind", "nervous", ["jittery", "tense", "on edge", "stage-frightened"], "紧张忐忑的", "口语/阅读", "Almost everyone feels a little jittery before walking into the exam room.", "butterflies in my stomach 紧张得心里七上八下"],
+      ["mind", "calm down", ["compose oneself", "settle nerves", "steady oneself", "breathe easy"], "稳住情绪、镇定下来", "口语/阅读", "A warm smile from the examiner helped settle my nerves.", "settle one's nerves 平复紧张情绪"],
+      ["study", "achievement", ["milestone", "breakthrough", "triumph", "accomplishment"], "成就、里程碑", "阅读/口语", "Speaking fluently for two minutes straight felt like a huge milestone.", "accomplishment 成就感"],
+      ["mind", "mindset", ["attitude", "outlook", "perspective", "mentality"], "心态、思维方式", "阅读/写作", "A growth mindset helps learners enjoy challenges.", "growth mindset 成长型思维"],
+      ["problem", "setback", ["bump in the road", "hurdle", "disappointment", "stumble"], "挫折、小波折", "口语/阅读", "One rough practice test is just a small bump in the road.", "bump in the road 路上的小颠簸"],
+      ["mind", "proud", ["fulfilled", "gratified", "thrilled", "pleased with oneself"], "自豪满足的", "口语", "I felt genuinely proud when I looked back at my 30-day streak.", "fulfilled 内心充实满足"],
+      ["cause", "rewarding", ["worthwhile", "fulfilling", "gratifying", "enriching"], "有收获的、值得的", "口语/写作", "Seeing your own improvement week by week is deeply rewarding.", "enriching 让人丰盈成长的"]
+    ],
+    "plainDrills": [
+      {
+        "id": "w16_plain_1",
+        "category": "study",
+        "intent": "change",
+        "stiffChinese": "备考口语时别死磕完美不敢开口，一步一个脚印练下去，每天的小进步很快就能攒出自信。",
+        "traps": ["用 progress over perfection + take things one step at a time + build up my confidence"],
+        "plainChinese": "练口语重在进步不求完美，一步一步练，自信很快就攒起来了。",
+        "skeletonNote": "Focus on progress over perfection—taking it one step at a time builds up...",
+        "blocks": ["Focus on progress", "over perfection—", "taking things one step at a time", "gradually builds up", "your speaking confidence."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Don't worry about being perfect when you speak—taking small daily steps will make you way more confident.", "zh": "开口别怕不完美，每天迈一小步很快就能自信起来。" },
+          { "level": "地道流畅版 (7.0)", "en": "Focus on progress over perfection—taking things one step at a time gradually builds up your speaking confidence.", "zh": "追求进步而不是完美，一步一个脚印慢慢就能攒起开口的底气。" }
+        ],
+        "relatedCollocations": ["w16_col_3", "w16_col_5", "w16_col_2"]
+      },
+      {
+        "id": "w16_plain_2",
+        "category": "stress",
+        "intent": "relax",
+        "stiffChinese": "平时多计时模拟练习教会了我在高压考场下保持沉着冷静，就算遇到小挫折也能很快满血弹回。",
+        "traps": ["用 keep my cool under pressure + bounce back from setbacks"],
+        "plainChinese": "平时常计时模拟帮我在考场上沉得住气，哪怕发挥失常也能很快弹回来。",
+        "skeletonNote": "Timed practice taught me how to keep my cool..., and bounce back...",
+        "blocks": ["Regular timed practice", "taught me to keep my cool", "under pressure", "and bounce back quickly", "from minor setbacks."],
+        "versions": [
+          { "level": "大白话保底版 (6.0)", "en": "Practicing with a timer helped me stay calm during exams and recover fast from mistakes.", "zh": "计时练习帮我在考试时保持淡定，犯了错也能很快调整过来。" },
+          { "level": "地道流畅版 (7.0)", "en": "Regular timed practice taught me to keep my cool under pressure and bounce back quickly from minor setbacks.", "zh": "平时定期计时练习教会我在高压下沉住气，遇到小波折也能迅速满血弹回。" }
+        ],
+        "relatedCollocations": ["w16_col_1", "w16_col_4"]
+      }
+    ],
+    "speakingPrompt": {
+      "id": "w16_spk_1",
+      "part": "Part 2",
+      "topic": "本周特辑 · 一次你克服紧张并赢得自信的经历",
+      "question": "Describe a goal you worked hard to achieve and felt proud of.",
+      "questionZh": "描述一个你努力达成并让自己特别自豪的目标",
+      "bullets": ["是什么目标（突破不敢开口/考过某个考试）", "中间遇到什么困难（紧张/卡瓶颈）", "怎么克服的（一步步练、沉住气、努力没白费）"],
+      "starters": ["One goal I'm genuinely proud of achieving is finally overcoming my fear of speaking English...", "At first I kept worrying about making grammar mistakes, until I focused on progress over perfection..."],
+      "targetChunks": ["progress over perfection", "take things one step at a time", "build up my confidence", "keep my cool under pressure"],
+      "modelPlain": "One goal I'm genuinely proud of is finally getting comfortable speaking English out loud. At first I was terrified of grammar slips, so I froze whenever someone asked me a question. Things changed when I started focusing on progress over perfection and taking things one step at a time—just ten minutes of chunks and speaking practice every morning. Slowly I built up my confidence, learned to keep my cool under pressure, and all that steady effort really paid off."
+    }
+  }
+]
