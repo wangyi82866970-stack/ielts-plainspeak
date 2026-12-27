@@ -1,0 +1,23 @@
+{
+  "version": "v1.4.0",
+  "patchNumber": 0,
+  "publishedWeeks": [
+    1
+  ],
+  "lastUpdated": "2026-12-27",
+  "history": [
+    {
+      "week": 1,
+      "theme": "健康饮食与轻断食习惯",
+      "summary": "本周新增 5 条饮食健康地道搭配、8 组剑雅高频饮食/健康同替词群、2 句大白话改写与 1 道 Part 1 开口新题。",
+      "date": "2026-12-27",
+      "version": "v1.4.0",
+      "stats": {
+        "collocations": 5,
+        "synonyms": 8,
+        "plainDrills": 2,
+        "speaking": 1
+      }
+    }
+  ]
+}
