@@ -1,0 +1,85 @@
+name: Weekly Auto-Update PlainSpeak Content
+
+on:
+  schedule:
+    # Every Monday at 00:00 UTC = 08:00 Beijing Time (CST)
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  weekly-publish:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout automation queue
+        uses: actions/checkout@v4
+
+      - name: Setup Python and edge-tts
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q edge-tts
+
+      - name: Download current live site bundle
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p _site
+          gh release download --repo "${{ github.repository }}" --pattern "site-bundle.zip" --dir .
+          unzip -q site-bundle.zip -d _site
+          rm -f _site/edgeone.json site-bundle.zip
+          touch _site/.nojekyll
+
+      - name: Generate next weekly content drop and neural MP3 audio
+        run: |
+          python3 weekly-automation/run_weekly_update.py --target-dir _site --bump-version
+
+      - name: Repack updated site bundle
+        run: |
+          python3 -c "
+          import zipfile
+          from pathlib import Path
+          site = Path("_site")
+          with zipfile.ZipFile("site-bundle.zip", "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+              for f in sorted(site.rglob("*")):
+                  if f.is_file():
+                      zf.write(f, f.relative_to(site).as_posix())
+          print("Repacked site-bundle.zip")
+          "
+
+      - name: Commit updated weekly state and publish new release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NEW_VER=$(python3 -c "import json; print(json.load(open("weekly-automation/state.json"))["version"])")
+          THEME=$(python3 -c "import json; h=json.load(open("weekly-automation/state.json"))["history"]; print(h[0]["theme"] if h else "Weekly Update")")
+          SUMMARY=$(python3 -c "import json; h=json.load(open("weekly-automation/state.json"))["history"]; print(h[0]["summary"] if h else "Weekly content update")")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add weekly-automation/state.json
+          git commit -m "chore(weekly): publish ${NEW_VER} - ${THEME} [skip ci]"
+          git push origin main
+          gh release create "${NEW_VER}" site-bundle.zip --repo "${{ github.repository }}" --title "PlainSpeak ${NEW_VER} · ${THEME}" --notes "${SUMMARY}"
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy updated site to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
