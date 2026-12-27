@@ -191,7 +191,7 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
         state["publishedWeeks"] = sorted(published_nums)
         if bump_version:
             state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v1.5.{state['patchNumber']}"
+            state["version"] = f"v1.6.{state['patchNumber']}"
         state["lastUpdated"] = now_cst
         entry = {
             "week": next_pack["week"],
@@ -212,7 +212,7 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
         # Queue exhausted: rotate curated review spotlight cleanly without failing
         if bump_version:
             state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v1.5.{state['patchNumber']}"
+            state["version"] = f"v1.6.{state['patchNumber']}"
         state["lastUpdated"] = now_cst
         rot_idx = int(state.get("patchNumber", 0)) % len(all_packs)
         spot = all_packs[rot_idx]
@@ -274,6 +274,17 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
                 manifest[accent][text] = ok_lookup[accent][tts_str]
 
     save_manifest_js(manifest_path, manifest)
+
+    # Bump ?v= cache-busting query strings inside target_dir/index.html so WeChat/browsers never serve stale JS/CSS
+    index_path = target_dir / "index.html"
+    if index_path.exists():
+        ver_tag = str(state["version"]).lstrip("v")
+        raw_html = index_path.read_text(encoding="utf-8")
+        updated_html = re.sub(r'(\.(?:css|js))\?v=[^"]+', rf'\1?v={ver_tag}', raw_html)
+        if updated_html != raw_html:
+            index_path.write_text(updated_html, encoding="utf-8")
+            print(f"Bumped index.html asset cache-buster to ?v={ver_tag}")
+
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Weekly audio sync done: {len(unique_tts) * 2} clips verified, {added_keys} new manifest keys.")
     return state
