@@ -191,7 +191,7 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
         state["publishedWeeks"] = sorted(published_nums)
         if bump_version:
             state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v1.4.{state['patchNumber']}"
+            state["version"] = f"v1.5.{state['patchNumber']}"
         state["lastUpdated"] = now_cst
         entry = {
             "week": next_pack["week"],
@@ -212,7 +212,7 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
         # Queue exhausted: rotate curated review spotlight cleanly without failing
         if bump_version:
             state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v1.4.{state['patchNumber']}"
+            state["version"] = f"v1.5.{state['patchNumber']}"
         state["lastUpdated"] = now_cst
         rot_idx = int(state.get("patchNumber", 0)) % len(all_packs)
         spot = all_packs[rot_idx]
