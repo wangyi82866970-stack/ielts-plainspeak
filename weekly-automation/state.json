@@ -1,17 +1,18 @@
 {
-  "version": "v2.1.11",
-  "patchNumber": 11,
+  "version": "v2.2.1",
+  "patchNumber": 1,
   "publishedWeeks": [
     1,
     2
   ],
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-28 10:16",
   "history": [
     {
       "week": 2,
       "theme": "数字极简与专注力管理",
       "summary": "本周聚焦防手机分心与深度专注，新增 5 条高频习惯语块、8 组科技/注意力剑雅同替词群与全新口语练题。",
       "date": "2026-12-28",
+      "updatedAt": "2026-12-28 08:51",
       "version": "v2.1.11",
       "stats": {
         "collocations": 5,
