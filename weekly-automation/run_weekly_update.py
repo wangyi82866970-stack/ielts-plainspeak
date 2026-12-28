@@ -177,6 +177,18 @@ def write_weekly_drops_js(out_path: Path, version: str, published_packs: list[di
     out_path.write_text(js, encoding="utf-8")
 
 
+def compute_next_version(state: dict) -> tuple[str, int]:
+    """Preserve current MAJOR.MINOR (e.g. v2.2.1 -> v2.2.2) instead of hardcoding v2.1.x."""
+    cur_ver = str(state.get("version") or "v2.2.0").strip()
+    m = re.match(r"^v?(\d+)\.(\d+)\.(\d+)$", cur_ver)
+    if m:
+        major, minor, patch = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        next_patch = patch + 1
+        return f"v{major}.{minor}.{next_patch}", next_patch
+    next_patch = int(state.get("patchNumber", 0)) + 1
+    return f"v2.2.{next_patch}", next_patch
+
+
 async def run_update(target_dir: Path, bump_version: bool) -> dict:
     state_path = SCRIPT_DIR / "state.json"
     state = json.loads(state_path.read_text(encoding="utf-8"))
@@ -184,20 +196,24 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
     published_nums = set(state.get("publishedWeeks", []))
 
     next_pack = next((p for p in all_packs if p["week"] not in published_nums), None)
-    now_cst = datetime.now(CST).strftime("%Y-%m-%d")
+    now_dt = datetime.now(CST)
+    now_cst_date = now_dt.strftime("%Y-%m-%d")
+    now_cst_ts = now_dt.strftime("%Y-%m-%d %H:%M")
 
     if next_pack:
         published_nums.add(next_pack["week"])
         state["publishedWeeks"] = sorted(published_nums)
         if bump_version:
-            state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v2.1.{state['patchNumber']}"
-        state["lastUpdated"] = now_cst
+            new_ver, new_patch = compute_next_version(state)
+            state["version"] = new_ver
+            state["patchNumber"] = new_patch
+        state["lastUpdated"] = now_cst_ts
         entry = {
             "week": next_pack["week"],
             "theme": next_pack["theme"],
             "summary": next_pack["summary"],
-            "date": now_cst,
+            "date": now_cst_date,
+            "updatedAt": now_cst_ts,
             "version": state["version"],
             "stats": {
                 "collocations": len(next_pack.get("collocations", [])),
@@ -207,24 +223,26 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
             },
         }
         state.setdefault("history", []).insert(0, entry)
-        print(f"Publishing Week {next_pack['week']}: {next_pack['theme']} ({state['version']})")
+        print(f"Publishing Week {next_pack['week']}: {next_pack['theme']} ({state['version']} @ {now_cst_ts})")
     else:
         # Queue exhausted: rotate curated review spotlight cleanly without failing
         if bump_version:
-            state["patchNumber"] = int(state.get("patchNumber", 0)) + 1
-            state["version"] = f"v2.1.{state['patchNumber']}"
-        state["lastUpdated"] = now_cst
+            new_ver, new_patch = compute_next_version(state)
+            state["version"] = new_ver
+            state["patchNumber"] = new_patch
+        state["lastUpdated"] = now_cst_ts
         rot_idx = int(state.get("patchNumber", 0)) % len(all_packs)
         spot = all_packs[rot_idx]
         state.setdefault("history", []).insert(0, {
             "week": len(state.get("history", [])) + 1,
             "theme": f"精选复盘特辑 · {spot['theme']}",
             "summary": "16 周主扩展包已全量开放，本周为你重点推荐本主题做深度复盘与脱敏巩固！",
-            "date": now_cst,
+            "date": now_cst_date,
+            "updatedAt": now_cst_ts,
             "version": state["version"],
             "stats": {"collocations": 0, "synonyms": 0, "plainDrills": 0, "speaking": 0},
         })
-        print(f"All {len(all_packs)} packs live; published review spotlight ({state['version']})")
+        print(f"All {len(all_packs)} packs live; published review spotlight ({state['version']} @ {now_cst_ts})")
 
     published_packs = [p for p in all_packs if p["week"] in set(state["publishedWeeks"])]
 
@@ -275,15 +293,24 @@ async def run_update(target_dir: Path, bump_version: bool) -> dict:
 
     save_manifest_js(manifest_path, manifest)
 
-    # Bump ?v= cache-busting query strings inside target_dir/index.html so WeChat/browsers never serve stale JS/CSS
+    # Bump ?v= cache-busting query strings and static fallback version/timestamp inside target_dir/index.html
     index_path = target_dir / "index.html"
     if index_path.exists():
-        ver_tag = str(state["version"]).lstrip("v")
+        ver_str = str(state["version"])
+        ver_tag = ver_str.lstrip("v")
+        upd_str = str(state["lastUpdated"])
+        latest_hist = (state.get("history") or [{}])[0]
+        wk_label = f"Week {latest_hist.get('week', '')} · {latest_hist.get('theme', '')}"
         raw_html = index_path.read_text(encoding="utf-8")
         updated_html = re.sub(r'(\.(?:css|js))\?v=[^"]+', rf'\1?v={ver_tag}', raw_html)
+        updated_html = re.sub(r'(id="hdr-site-version">)[^<]+(</span>)', rf'\g<1>{ver_str}\2', updated_html)
+        updated_html = re.sub(r'(id="hdr-site-updated">)[^<]+(</span>)', rf'\g<1>更新于 {upd_str}\2', updated_html)
+        updated_html = re.sub(r'(id="hdr-site-week">)[^<]+(</span>)', rf'\g<1>{wk_label}\2', updated_html)
+        updated_html = re.sub(r'(id="ftr-site-version">)[^<]+(</strong>)', rf'\g<1>{ver_str}\2', updated_html)
+        updated_html = re.sub(r'(id="ftr-site-updated">)[^<]+(</span>)', rf'\g<1>最近更新：{upd_str} (北京时间)\2', updated_html)
         if updated_html != raw_html:
             index_path.write_text(updated_html, encoding="utf-8")
-            print(f"Bumped index.html asset cache-buster to ?v={ver_tag}")
+            print(f"Bumped index.html assets & version display to {ver_str} ({upd_str})")
 
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Weekly audio sync done: {len(unique_tts) * 2} clips verified, {added_keys} new manifest keys.")
