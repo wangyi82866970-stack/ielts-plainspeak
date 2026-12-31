@@ -1,11 +1,11 @@
 {
-  "version": "v3.0.1",
-  "patchNumber": 1,
+  "version": "v3.1.0",
+  "patchNumber": 0,
   "publishedWeeks": [
     1,
     2
   ],
-  "lastUpdated": "2026-12-31 12:35",
+  "lastUpdated": "2026-12-31 12:45",
   "history": [
     {
       "week": 2,
